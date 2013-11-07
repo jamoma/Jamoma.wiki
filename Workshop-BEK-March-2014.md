@@ -1,4 +1,4 @@
-h1. Participants and dates:
+# Participants and dates:
 
 Nathan Wolek:
 
