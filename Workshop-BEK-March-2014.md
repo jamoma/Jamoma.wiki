@@ -5,3 +5,9 @@ Nathan Wolek:
 * Arrives 2014-03-01 12:15
 * Departs 2014-03-10 06:30
 * Hotel booked? YES
+
+Tim Place
+
+* Planned arrival 2014-03-02
+* Planned departure 2014-03-09
+* Hotel booked? YES
