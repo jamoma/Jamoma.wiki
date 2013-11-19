@@ -1,3 +1,7 @@
+## Topics:
+
+* Should we get rid of the leftmost outlet of j.parameter and friends?
+
 ## Participants and dates:
 
 Nathan Wolek:
