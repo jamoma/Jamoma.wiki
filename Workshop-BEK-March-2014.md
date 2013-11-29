@@ -1,3 +1,8 @@
+## Schedule:
+* March 2-5: Jamoma 0.6 development
+* March 6: Jamoma BOD - How to administer the development effort and best structure workflow for the future?
+* March 7-9: Jamoma Core/C++ development
+
 ## Topics:
 
 * Should we get rid of the leftmost outlet of j.parameter and friends?
