@@ -25,6 +25,15 @@ Trond:
 
 * Out of Bergen the week before the workshop, planned return on the 1st
 
+Adrian: 
+
+coming with girlfriend
+
+* Planned arrival 2014-03-01 or 02
+* Planned departure 2014-03-09 or 10
+* Hotel booked? No. Keen to team up and rent an apartment with others.
+
+
 ## Funding
 
 * Tim Place: Covered by BEK and GMEA
