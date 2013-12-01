@@ -24,3 +24,15 @@ Tim Place
 Trond:
 
 * Out of Bergen the week before the workshop, planned return on the 1st
+
+## Funding
+
+* Tim Place: Covered by BEK and GMEA
+* Nathan: Has funding for flight
+* Pascal
+* Theo: GMEA(?)
+* Julien: GMEA(?)
+* Adrian:	
+* Henrique: ?
+* Jasch: Covered by BEK
+* Trond 
