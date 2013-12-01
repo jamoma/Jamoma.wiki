@@ -34,9 +34,9 @@ Adrian:
 
 ## Participants happy to share a house\apparent
 
-Adrian +1
-Henrique
-Pascal
+* Adrian +1
+* Henrique
+* Pascal
 
 ## Funding
 
