@@ -33,6 +33,6 @@ Trond:
 * Theo: GMEA(?)
 * Julien: GMEA(?)
 * Adrian:	
-* Henrique: ?
+* Henrique: Has no funding
 * Jasch: Covered by BEK
 * Trond 
