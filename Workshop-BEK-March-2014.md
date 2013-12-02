@@ -17,8 +17,8 @@ Nathan Wolek:
 
 Tim Place
 
-* Planned arrival 2014-03-02
-* Planned departure 2014-03-09
+* Arrival 2014-03-02 16:30
+* Departure 2014-03-09 10:20
 * Hotel booked? YES
 
 Trond:
