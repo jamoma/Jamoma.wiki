@@ -32,6 +32,10 @@ Adrian:
 * Planned departure 2014-03-09 or 10
 * Hotel booked? No. Keen to team up and rent an apartment with others.
 
+Jan:
+
+* Not able to arrive earlier than late evening 6th or 7th.
+
 ## Participants happy to share a house\apparent
 
 * Adrian +1
