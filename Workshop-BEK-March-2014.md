@@ -12,7 +12,7 @@
 Nathan Wolek:
 
 * Arrives 2014-03-01 12:15
-* Departs 2014-03-10 06:30
+* Departs 2014-03-10 06:30 (early flight, so might need to stay at airport hotel last night?)
 * Hotel booked? YES
 
 Tim Place
@@ -41,11 +41,12 @@ Jan:
 * Adrian +1
 * Henrique
 * Pascal
+* Nathan
 
 ## Funding
 
 * Tim Place: Covered by BEK and GMEA
-* Nathan: Has funding for flight
+* Nathan: Stetson is covering flight
 * Pascal
 * Theo: GMEA(?)
 * Julien: GMEA(?)
