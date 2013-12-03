@@ -6,6 +6,8 @@
 ## Topics:
 
 * Should we get rid of the leftmost outlet of j.parameter and friends?
+* How to monitor incomming messages to a model (or one specific j.message/j.parameter object)
+* Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
 
 ## Participants and dates:
 
