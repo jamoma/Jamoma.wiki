@@ -49,10 +49,10 @@ Jan:
 
 * Tim Place: Covered by BEK and GMEA
 * Nathan: Stetson is covering flight
-* Pascal
-* Theo: GMEA(?)
-* Julien: GMEA(?)
-* Adrian: no external funding
-* Henrique: Has no funding
-* Jasch: Covered by BEK
+* Pascal: Funded by BEK
+* Theo: GMEA
+* Julien: GMEA
+* Adrian: Funded by BEK
+* Henrique: Funded by BEK
+* Jasch: Funded by BEK
 * Trond 
