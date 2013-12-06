@@ -9,6 +9,7 @@
 * How to monitor incomming messages to a model (or one specific j.message/j.parameter object)
 * Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
 * How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list
+* Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
 
 ## Participants and dates:
 
