@@ -3,7 +3,7 @@
 * March 6: Jamoma BOD - How to administer the development effort and best structure workflow for the future?
 * March 7-9: Jamoma Core/C++ development
 
-## Topics:
+## Topics for discussions:
 
 * Should we get rid of the leftmost outlet of j.parameter and friends?
 * How to monitor incomming messages to a model (or one specific j.message/j.parameter object)
@@ -11,6 +11,7 @@
 * How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list
 * Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
 * How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html)
+* With the model-view-controller separation in 0.6, is j.paramui becomming an anachronism? If this object is to make sense, it should rather be a j.remoteui. De we want to update/alter and maintain it, or should we rqther disregard of it?
 
 ## Participants and dates:
 
