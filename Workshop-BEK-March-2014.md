@@ -58,5 +58,6 @@ Jan:
 * Julien: GMEA
 * Adrian: Funded by BEK
 * Henrique: Funded by BEK
-* Jasch: Funded by BEK
 * Trond 
+* Thorolf: Based in Bergen
+* Eirik: Funded by BEK
