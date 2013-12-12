@@ -38,9 +38,13 @@ Adrian:
 * Planned departure 2014-03-09 or 10
 * Hotel booked? No. Keen to team up and rent an apartment with others.
 
-Jan:
+Thorolf Thuestad:
 
-* Not able to arrive earlier than late evening 6th or 7th.
+* Participating first three days (Sunday - Tuesday)
+
+Eirik:
+
+* Participating first three days (Sunday - Tuesday)
 
 ## Participants happy to share a house\apparent
 
