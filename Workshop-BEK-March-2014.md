@@ -52,6 +52,8 @@ Eirik:
 * Henrique
 * Pascal
 * Nathan
+* Julien
+* Théo
 
 ## Funding
 
