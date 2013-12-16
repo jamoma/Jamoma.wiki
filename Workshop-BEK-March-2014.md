@@ -46,6 +46,10 @@ Eirik:
 
 * Participating first three days (Sunday - Tuesday)
 
+Julien and Théo :
+
+* Arriving 1st, leaving 6th
+
 ## Participants happy to share a house\apparent
 
 * Adrian +1
