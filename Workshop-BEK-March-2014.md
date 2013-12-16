@@ -50,11 +50,17 @@ Julien and Théo :
 
 * Arriving 1st, leaving 6th
 
+Pascal : 
+
+* Arrives march 1st at 4:30pm
+* Aurélie (wife) arrives on 6th-4:30pm 
+* Leaves march 9th at noon by train to Oslo
+
 ## Participants happy to share a house\apparent
 
 * Adrian +1
 * Henrique
-* Pascal
+* Pascal(+Aurélie)
 * Nathan
 * Julien
 * Théo
