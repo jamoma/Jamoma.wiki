@@ -12,6 +12,8 @@
 * Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
 * How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html)
 * With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. De we want to update/alter and maintain it, or should we rather disregard of it?
+* Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
+* Documentation and structuring of help patches
 
 ## Participants and dates:
 
