@@ -55,6 +55,7 @@ Julien and Théo :
 Pascal : 
 
 * Arrives march 1st at 4:30pm
+* Participates until the 6th end-of-afternoon
 * Aurélie (wife) arrives on 6th-4:30pm 
 * Leaves march 9th at noon by train to Oslo
 
