@@ -59,14 +59,21 @@ Pascal :
 * Aurélie (wife) arrives on 6th-4:30pm 
 * Leaves march 9th at noon by train to Oslo
 
-## Participants happy to share a house\apparent
+## Two appartments booked
+
+Both booked March from March 1 to March 9.
+
+Flat 1:
 
 * Adrian +1
 * Henrique
-* Pascal(+Aurélie)
-* Nathan
-* Julien
-* Théo
+
+Flat 2:
+
+* Pascal
+* Julien (leaving 6th)
+* Théo (leaving 6th)
+* Aurélie (arriving 6th)
 
 ## Funding
 
