@@ -36,9 +36,8 @@ Trond:
 Adrian: 
 
 * coming with a girlfriend
-* Planned arrival 2014-03-01 or 02
-* Planned departure 2014-03-09 or 10
-* Hotel booked? No. Keen to team up and rent an apartment with others.
+* Ariving 2014-03-01 11:30
+* Planned departure 2014-03-12, spends the last few days on vacation
 
 Thorolf Thuestad:
 
