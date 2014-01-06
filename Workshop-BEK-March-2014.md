@@ -20,7 +20,7 @@
 
 ### Surround models
 * Should surround models be renamed from the current sur.foo~.model to foo≈.model?
-* Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful.
+* Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This need to be fully implemented before Theo leaves.**
 
 ### Controlling models
 * How to monitor incoming messages to a model (or one specific j.message/j.parameter object)
