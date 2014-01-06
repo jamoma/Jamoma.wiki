@@ -16,11 +16,11 @@
 
 ### Views
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
-* What will be the best practice for reusing pasrts of views in a similar way to how models can be embedded in models?
+* What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models?
 
 ### Surround models
 * Should surround models be renamed from the current sur.foo~.model to foo≈.model?
-* Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This need to be fully implemented before Theo leaves.**
+* Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.**
 
 ### Controlling models
 * How to monitor incoming messages to a model (or one specific j.message/j.parameter object)
