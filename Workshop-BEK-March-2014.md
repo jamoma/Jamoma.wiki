@@ -15,6 +15,11 @@
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
 * Documentation and structuring of help patches
 
+### Surround models:
+
+* Should surround models be renamed from the current sur.foo~ to foo≈?
+* Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful.
+
 ## Participants and dates:
 
 Nathan Wolek:
