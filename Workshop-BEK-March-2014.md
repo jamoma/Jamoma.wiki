@@ -5,20 +5,34 @@
 
 ## Topics for discussions:
 
+### Externals:
 * Should we get rid of the leftmost outlet of j.parameter and friends?
-* How to monitor incomming messages to a model (or one specific j.message/j.parameter object)
-* Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
-* How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list
+* With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. De we want to update/alter and maintain it, or should we rather disregard of it?
+
+### Models:
+
 * Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
 * How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html)
-* With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. De we want to update/alter and maintain it, or should we rather disregard of it?
+* How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list
+
+### Views:
+
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
-* Documentation and structuring of help patches
+* What will be the best practice for reusing pasrts of views in a similar way to how models can be embedded in models?
 
 ### Surround models:
 
 * Should surround models be renamed from the current sur.foo~ to foo≈?
 * Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful.
+
+### Controlling models
+
+* How to monitor incoming messages to a model (or one specific j.message/j.parameter object)
+* Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
+
+### Documentation:
+
+* Documentation and structuring of help patches
 
 ## Participants and dates:
 
