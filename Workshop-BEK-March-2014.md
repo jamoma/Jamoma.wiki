@@ -19,7 +19,7 @@
 * What will be the best practice for reusing pasrts of views in a similar way to how models can be embedded in models?
 
 ### Surround models
-* Should surround models be renamed from the current sur.foo~ to foo≈?
+* Should surround models be renamed from the current sur.foo~.model to foo≈.model?
 * Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful.
 
 ### Controlling models
