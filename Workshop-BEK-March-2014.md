@@ -29,6 +29,7 @@
 
 ### Documentation
 * Documentation and structuring of help patches
+* Further work on the web site
 
 ## Jamoma BOD meeting:
 
