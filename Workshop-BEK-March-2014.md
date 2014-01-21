@@ -30,6 +30,21 @@
 ### Documentation
 * Documentation and structuring of help patches
 
+## Jamoma BOD meeting:
+
+How do we administer the Jamoma project in the future?
+
+We need to agree on and adhere to best practise regarding:
+
+# Development of unit tests
+# Systematically running unit tests to ensure that new commits are "good" before merging new stuff to dev branch
+# Development of integration tests
+# Systematically running integration tests to ensure that new commits are "good" before merging new stuff to dev branch
+# Always properly Doxygen-documenting new files when they are added to one of the repos
+# Always properly Doxygen-documenting new variables, classes, methods, etc. when added to preexisting files
+# How can future development happen in many small incremental steps that avoids "breaking everything" the way we have experienced over and over again?
+# How do we organise development sprints in the future?
+
 ## Participants and dates:
 
 Nathan Wolek:
