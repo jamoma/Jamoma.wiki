@@ -36,6 +36,7 @@ How do we administer the Jamoma project in the future?
 
 We need to agree on and adhere to best practise regarding:
 
+* Correct workflow regarding git branches (across submodules)
 * Development of unit tests
 * Systematically running unit tests to ensure that new commits are "good" before merging new stuff to dev branch
 * Development of integration tests
