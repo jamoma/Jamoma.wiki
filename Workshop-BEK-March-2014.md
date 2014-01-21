@@ -32,7 +32,7 @@
 
 ## Jamoma BOD meeting:
 
-How do we administer the Jamoma project in the future?
+h3. How do we administer the Jamoma project in the future?
 
 We need to agree on and adhere to best practise regarding:
 
@@ -45,6 +45,12 @@ We need to agree on and adhere to best practise regarding:
 * Always properly Doxygen-documenting new variables, classes, methods, etc. when added to preexisting files
 * How can future development happen in many small incremental steps that avoids "breaking everything" the way we have experienced over and over again?
 * How do we organise development sprints in the future?
+* How do we assign version numbers to Jamoma in the future?
+
+h3. Completing 0.6
+
+Making concrete plans for finishing the 0.6 port.
+
 
 ## Participants and dates:
 
