@@ -32,7 +32,7 @@
 
 ## Jamoma BOD meeting:
 
-h3. How do we administer the Jamoma project in the future?
+### How do we administer the Jamoma project in the future?
 
 We need to agree on and adhere to best practise regarding:
 
@@ -47,7 +47,7 @@ We need to agree on and adhere to best practise regarding:
 * How do we organise development sprints in the future?
 * How do we assign version numbers to Jamoma in the future?
 
-h3. Completing 0.6
+### Completing 0.6
 
 Making concrete plans for finishing the 0.6 port.
 
