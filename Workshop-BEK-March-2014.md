@@ -28,6 +28,7 @@
 ### Controlling models
 * How to monitor incoming messages to a model (or one specific j.message/j.parameter object). And related: Is j.message expected to produce output from the j.model object or not?
 * Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
+* namespace selection round up for state storage (absolute vs relative storage, namespace selection)
 
 ### Documentation
 * Documentation and structuring of help patches
