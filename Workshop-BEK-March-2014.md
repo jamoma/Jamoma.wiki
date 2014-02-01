@@ -34,6 +34,9 @@
 * Documentation and structuring of help patches
 * Further work on the web site
 
+### Maintenance
+* Update/clean out files from the Tools folder.
+
 ## Jamoma BOD meeting:
 
 ### How do we administer the Jamoma project in the future?
