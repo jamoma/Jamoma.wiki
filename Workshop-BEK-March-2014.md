@@ -62,23 +62,19 @@ Making concrete plans for finishing the 0.6 port.
 ## Participants and dates:
 
 Nathan Wolek:
-
 * Arrives 2014-03-01 12:15
 * Departs 2014-03-10 06:30 (early flight, so might need to stay at airport hotel last night?)
 * Hotel booked? YES
 
 Tim Place
-
 * Arrival 2014-03-02 16:30
 * Departure 2014-03-09 10:20
 * Hotel booked? YES
 
 Trond:
-
 * Out of Bergen the week before the workshop, planned return on the 1st
 
 Adrian: 
-
 * coming with a girlfriend
 * Arriving 2014-03-01 11:30
 * Planned departure 2014-03-12, spends the last few days on vacation
@@ -88,23 +84,23 @@ Henrique:
 * Departure 2014-03-09 19:00
 
 Thorolf Thuestad:
-
 * Participating first three days (Sunday - Tuesday)
 
 Eirik:
-
 * Participating first three days (Sunday - Tuesday)
 
-Julien and Théo :
-
-* Arriving 1st, leaving 6th
+Théo :
+* Arriving 2014-03-01 16:30
+* Departure 2014-03-06 17:30
 
 Pascal : 
-
-* Arrives march 1st at 4:30pm
+* Arriving 2014-03-01 16:30
 * Participates until the 6th end-of-afternoon
 * Aurélie (wife) arrives on 6th-4:30pm 
-* Leaves march 9th at noon by train to Oslo
+* Leaves March 9th at noon by train to Oslo
+
+Julien
+* Unfortunately Julien won't be able to participate... :-(
 
 ## Two appartments booked
 
