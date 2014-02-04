@@ -80,8 +80,12 @@ Trond:
 Adrian: 
 
 * coming with a girlfriend
-* Ariving 2014-03-01 11:30
+* Arriving 2014-03-01 11:30
 * Planned departure 2014-03-12, spends the last few days on vacation
+
+Henrique:
+* Arriving 2014-03-01 11:30
+* Departure 2014-03-09 19:00
 
 Thorolf Thuestad:
 
