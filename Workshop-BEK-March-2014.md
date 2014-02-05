@@ -36,7 +36,7 @@
 
 ### Maintenance
 * Update/clean out files from the Tools folder.
-* Develop a script that syncs the git umbrella repository to submodules daily.
+* Develop a script that syncs the git umbrella repository to submodules regularly. [Issue 120](https://github.com/jamoma/Jamoma/issues/120)
 
 ## Jamoma BOD meeting:
 
