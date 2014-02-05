@@ -54,6 +54,7 @@ We need to agree on and adhere to best practise regarding:
 * How can future development happen in many small incremental steps that avoids "breaking everything" the way we have experienced over and over again?
 * How do we organise development sprints in the future?
 * How do we assign version numbers to Jamoma in the future?
+* Some of our issue lists are getting long and need pruning. What processes can we put in place for removing "stale" items? Who decides when an issue has gone stale?
 
 ### Completing 0.6
 
