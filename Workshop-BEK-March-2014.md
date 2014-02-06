@@ -61,6 +61,7 @@ We need to agree on and adhere to best practise regarding:
 * How do we organise development sprints in the future?
 * How do we assign version numbers to Jamoma in the future?
 * Some of our issue lists are getting long and need pruning. What processes can we put in place for removing "stale" items? Who decides when an issue has gone stale?
+* Should BOD minutes and other specifications be moved from Google Docs to GitHub wiki, so that we have it all in one and the same place (and so that it's publicly available, and linked to bug/feature issues, commits, etc )?
 
 ### Completing 0.6
 
