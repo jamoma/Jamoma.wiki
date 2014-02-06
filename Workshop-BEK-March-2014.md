@@ -50,7 +50,7 @@
 We need to agree on and adhere to best practise regarding:
 
 * Correct workflow regarding git branches (across submodules)
-** Would it be possible to create a ruby script that simplifies the process of updating the top-level repo when submodules are updated? Could that be automated? If so, would this be beneficial or not?
+    - Would it be possible to create a ruby script that simplifies the process of updating the top-level repo when submodules are updated? Could that be automated? If so, would this be beneficial or not?
 * Development of unit tests
 * Systematically running unit tests to ensure that new commits are "good" before merging new stuff to dev branch
 * Development of integration tests
