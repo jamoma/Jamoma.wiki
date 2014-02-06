@@ -38,6 +38,11 @@
 * Update/clean out files from the Tools folder.
 * Develop a script that syncs the git umbrella repository to submodules regularly. [Issue 120](https://github.com/jamoma/Jamoma/issues/120)
 
+### Server automation
+* Documenting the automation of nanoc rebuilds of Jamoma Web site
+* Completing (if it's not complete already) and document the automation of Doxygen compiling on a regular basis. As this documentation depends on updates to all of the repositories, we might want to consider if it either is to happen when master branch of top-level repo is updated, or if it is to be scheduled, e.g. nightly.
+* Automate and document release builds as well as nightly developer builds 
+
 ## Jamoma BOD meeting:
 
 ### How do we administer the Jamoma project in the future?
@@ -45,6 +50,7 @@
 We need to agree on and adhere to best practise regarding:
 
 * Correct workflow regarding git branches (across submodules)
+** Would it be possible to create a ruby script that simplifies the process of updating the top-level repo when submodules are updated? Could that be automated? If so, would this be beneficial or not?
 * Development of unit tests
 * Systematically running unit tests to ensure that new commits are "good" before merging new stuff to dev branch
 * Development of integration tests
