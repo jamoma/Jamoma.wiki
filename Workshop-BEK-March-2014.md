@@ -27,7 +27,8 @@
 ### Controlling models
 * How to monitor incoming messages to a model (or one specific j.message/j.parameter object). And related: Is j.message expected to produce output from the j.model object or not?
 * Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
-* namespace selection round up for state storage (absolute vs relative storage, namespace selection)
+* Namespace selection round up for state storage (absolute vs relative storage, namespace selection)
+* The "Edit current state as text" popup menu item of views need to be discussed. This was initially developed for the purpose of being able to edit cues manually, but the functionality of this menu item in 0.6 has been changed, rendering it unusable for the original purpose.
 
 ### Documentation
 * Documentation and structuring of help patches
