@@ -21,8 +21,7 @@
 
 ### Surround models
 * Should surround models be renamed from the current sur.foo~.model to foo≈.model?
-* Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.**
-* We need new j.in≈ and j.out≈ object. The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
+* Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.** The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
 * [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512) also indicates a problem with AudioGraph graph construction and muting that need to be examined.
 
 ### Controlling models
