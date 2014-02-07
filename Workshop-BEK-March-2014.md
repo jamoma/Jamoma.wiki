@@ -43,6 +43,9 @@
 * Completing (if it's not complete already) and document the automation of Doxygen compiling on a regular basis. As this documentation depends on updates to all of the repositories, we might want to consider if it either is to happen when master branch of top-level repo is updated, or if it is to be scheduled, e.g. nightly.
 * Automate and document release builds as well as nightly developer builds 
 
+## Future directions for development
+* Stian and Trond has started a wiki page for initial topics regarding how the user interaction experience with Jamoma models and views can be further improved in the future [here](https://github.com/jamoma/JamomaMax/wiki/User-interface-design-in-max)
+
 ## Jamoma BOD meeting:
 
 ### How do we administer the Jamoma project in the future?
