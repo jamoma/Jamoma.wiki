@@ -78,7 +78,7 @@ We need to agree on and adhere to best practise regarding:
 * Submodule  and folder structures
     - Can JamomaTest be integrated into JamomaMax, reducing the number of submodules by one?
     - Can JamomaDocumentation be integrated into top level repo, reducing the number of submodules by one?
-    - What's best practise for where JamomaCore iOS Xcode projects go, and how are they to be named?
+    - What's best practise for where JamomaCore iOS Xcode projects go, and how are they to be named? Currently some DSP extentions have Xcode projects with OSX as well as iOS targets, and others have only iOS. This should be harmonised.
 
 
 ### Completing 0.6
