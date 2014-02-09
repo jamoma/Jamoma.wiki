@@ -19,6 +19,10 @@
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
 * What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models?
 
+### Video models
+* Freeze and preview buttons do not work in video models, ref JamomaMax issues [522](https://github.com/jamoma/JamomaMax/issues/522) and [523](https://github.com/jamoma/JamomaMax/issues/523)
+* Are the j.in and j.out objects generic enough to cater of all kinds in signals, including jit.matrix, jit.gl.textures, dictionaries, FTM data types, or do we somehow need to discriminate. If so, should the name of j.in and j.out be changed to reflect their scope (e.g. j.jit.in and j.jit.out) similar to how j.in~ and j.out~ only work with MSP audio signals?
+
 ### Surround models
 * Should surround models be renamed from the current sur.foo~.model to foo≈.model?
 * Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.** The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
