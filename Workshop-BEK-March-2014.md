@@ -17,7 +17,8 @@
 
 ### Views
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
-* What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models?
+* What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views.
+
 
 ### Video models
 * Freeze and preview buttons do not work in video models, ref JamomaMax issues [522](https://github.com/jamoma/JamomaMax/issues/522) and [523](https://github.com/jamoma/JamomaMax/issues/523)
