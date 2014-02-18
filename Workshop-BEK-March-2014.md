@@ -14,6 +14,7 @@
 * Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
 * How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html)
 * How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list
+* Should the control inlets/outlets stay leftmost (and signal rightmost), when the Max convention is the reverse ? This is a problem with models implemented as externals, and a possible cause for confusion for newcomers. It also seems now the last possible time to change this, as 0.6 already induces a lot of backwards-compatibility mayhem...
 
 ### Views
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
@@ -29,6 +30,7 @@
 * Should surround models be renamed from the current sur.foo~.model to foo≈.model?
 * Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.** The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
 * [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512) also indicates a problem with AudioGraph graph construction and muting that need to be examined.
+* [JamomaCore issue #16](https://github.com/jamoma/JamomaCore/issues/16) indicates a problem with summing related to the front/back order of objects
 
 ### Controlling models
 * How to monitor incoming messages to a model (or one specific j.message/j.parameter object). And related: Is j.message expected to produce output from the j.model object or not?
