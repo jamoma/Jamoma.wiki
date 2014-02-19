@@ -41,6 +41,7 @@
 ### Documentation
 * Documentation and structuring of help patches
 * Further work on the web site
+* Question the different user bases/profiles of Jamoma for core objects/standard model libraries/modules… and determine which strategies we should implement, concerning different distributions, communication, documentation…  
 
 ### Maintenance
 * Update/clean out files from the Tools folder.
