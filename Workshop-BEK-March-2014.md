@@ -37,6 +37,7 @@
 * Namespace selection round up for state storage (absolute vs relative storage, namespace selection)
 * The "Edit current state as text" popup menu item of views need to be discussed. This was initially developed for the purpose of being able to edit cues manually, but the functionality of this menu item in 0.6 has been changed, rendering it unusable for the original purpose.
 * Should the control inlets/outlets stay leftmost (and signal rightmost), when the Max convention is the reverse ? This is a problem with models implemented as externals, and a possible cause for confusion for newcomers. It also seems now the last possible time to change this (before long), as 0.6 already induces a lot of backwards-compatibility mayhem...
+* Should we discuss the [OSC query proposal](https://github.com/mrRay/OSCQueryProposal) ?
 
 ### Documentation
 * Documentation and structuring of help patches
