@@ -119,9 +119,6 @@ Henrique:
 Thorolf Thuestad:
 * Participating first three days (Sunday - Tuesday)
 
-Eirik:
-* Participating first three days (Sunday - Tuesday)
-
 Théo :
 * Arriving 2014-03-01 16:30
 * Departure 2014-03-06 17:30
