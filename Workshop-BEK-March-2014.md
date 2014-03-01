@@ -66,11 +66,15 @@ We need to agree on and adhere to best practise regarding:
     - Correct workflow regarding git branches (across submodules)
         - Would it be possible to create a ruby script that simplifies the process of updating the top-level repo when submodules are updated? Could that be automated? If so, would this be beneficial or not?
     - Should BOD minutes and other specifications be moved from Google Docs to GitHub wiki, so that we have it all in one and the same place (and so that it's publicly available, and linked to bug/feature issues, commits, etc )?
+     -> Henrique: Is multi-user editing something relevant?
+
 * Testing
     - Development of unit tests
     - Systematically running unit tests to ensure that new commits are "good" before merging new stuff to dev branch
     - Development of integration tests
     - Systematically running integration tests to ensure that new commits are "good" before merging new stuff to dev branch
+     -> Henrique: Sounds like we would like to have a guy like this in the workflow: http://dploy.io
+
 * Doxygen
     - Always properly Doxygen-documenting new files when they are added to one of the repos
     - Always properly Doxygen-documenting new variables, classes, methods, etc. when added to preexisting files
@@ -78,8 +82,10 @@ We need to agree on and adhere to best practise regarding:
     - How can future development happen in many small incremental steps that avoids "breaking everything" the way we have experienced over and over again?
     - How do we organise development sprints in the future?
     - How do we assign version numbers to Jamoma in the future?
+     -> Henrique: just adding this link posted on the list: http://semver.org/
+
 * Management of issue trackers
-    - Some of our issue lists are getting long and need pruning. What processes can we put in place for removing "stale" items? Who decides when an issue has gone stale?
+    - Some of our issue lists are getting long and need pruning. What processes can we put in place for removing "stale" items? Who decides when an issue has gone stable?
     - Management of tags and milestones
 * Submodule  and folder structures
     - Can JamomaTest be integrated into JamomaMax, reducing the number of submodules by one?
