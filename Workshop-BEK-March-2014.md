@@ -65,6 +65,8 @@ We need to agree on and adhere to best practise regarding:
 * Git
     - Correct workflow regarding git branches (across submodules)
         - Would it be possible to create a ruby script that simplifies the process of updating the top-level repo when submodules are updated? Could that be automated? If so, would this be beneficial or not?
+        -> Henrique: This might actually break the repository as the new submodule commits might break the parent repository, that is why its important to test it and then, "commit the submodule" on the parent repository, so it stays "locked" into a working version.
+
     - Should BOD minutes and other specifications be moved from Google Docs to GitHub wiki, so that we have it all in one and the same place (and so that it's publicly available, and linked to bug/feature issues, commits, etc )?
      -> Henrique: Is multi-user editing something relevant?
 
@@ -73,14 +75,16 @@ We need to agree on and adhere to best practise regarding:
     - Systematically running unit tests to ensure that new commits are "good" before merging new stuff to dev branch
     - Development of integration tests
     - Systematically running integration tests to ensure that new commits are "good" before merging new stuff to dev branch
-     -> Henrique: Sounds like we would like to have a guy like this in the workflow: http://dploy.io
+     -> Henrique: Sounds like we would like to have a guy like this: http://dploy.io
 
 * Doxygen
     - Always properly Doxygen-documenting new files when they are added to one of the repos
     - Always properly Doxygen-documenting new variables, classes, methods, etc. when added to preexisting files
 * Best model for development cycles
     - How can future development happen in many small incremental steps that avoids "breaking everything" the way we have experienced over and over again?
+     -> Henrique: Long, boring and potentially useful: http://nvie.com/posts/a-successful-git-branching-model/
     - How do we organise development sprints in the future?
+     -> Henrique: Using https://waffle.io/jamoma/jamoma could be a good starting point!
     - How do we assign version numbers to Jamoma in the future?
      -> Henrique: just adding this link posted on the list: http://semver.org/
 
