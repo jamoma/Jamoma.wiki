@@ -17,15 +17,21 @@ We quickly identified the [externals, model & views](https://github.com/jamoma/J
 
 ## Topics & decisions
 
-__j.remote__ - A key issue ended up being the function of outlets in the j.remote object and we looked at the view of jmod.filter~ as an example of where the first and second outlets are both used. The second outlet is useful when connected to a UI object that controls multiple parameters and should be kept.
+### j.remote
+
+A key issue ended up being the function of outlets in the j.remote object and we looked at the view of jmod.filter~ as an example of where the first and second outlets are both used. The second outlet is useful when connected to a UI object that controls multiple parameters and should be kept.
 
 It has been decided that the default behavior for the highlight feature is that it works from the first outlet. If the UI object is not connected to the leftmost outlet, the 3rd outlet can be used instead.
 
-__integerArray & decimalArray__ - After an hour break for lunch, we resumed discussion at 14:30. The first topic was arrays, and whether to support/implement integerArray & decimalArray. The concern centered around the confusion between these two types and the idea that we could. A sidenote was made about the need to better document the [various datatypes in the tutorials](https://github.com/jamoma/JamomaMax/issues/531).
+### integerArray & decimalArray
+
+After an hour break for lunch, we resumed discussion at 14:30. The first topic was arrays, and whether to support/implement integerArray & decimalArray. The concern centered around the confusion between these two types and the idea that we could. A sidenote was made about the need to better document the [various datatypes in the tutorials](https://github.com/jamoma/JamomaMax/issues/531).
 
 Do we need integerArray at all? Earlier discussions suggests yes, but without very strong use cases. It’s not used much currently in 0.5.7, only for MIDI messages and channel setup in the sur.output~.module. Another possible use case came up: Describing pixel pairs in matrixes (.e.g. 100 120, and we probably want to describe them as integers). Porting DataspaceLib+FunctionLib+RampLib integration to Jamoma 0.6 doesn’t depend on this issue being solved first, we can do the same as we did in 0.5.7: first work on @type array, assuming only decimals, and later find/replace array => decimalArray and additionally implement integerArray. Nathan also raised the possibility that maybe we don’t need to distinguish between integer and integerArray if j.parameter and friends now internally use TTValue, as this can be expanded easily from single value to arrays. We’ll keep this discussion at the back of our minds while doing the run-though of C++ code.
 
-__j.node__ - At 15:00, we shifted to [an issue that Pascal raised](https://github.com/jamoma/JamomaMax/issues/388) regarding priorities in models. The essential proposal is for a j.node object that would allow users to set attributes for a group of j.parameter objects.
+### j.node
+
+At 15:00, we shifted to [an issue that Pascal raised](https://github.com/jamoma/JamomaMax/issues/388) regarding priorities in models. The essential proposal is for a j.node object that would allow users to set attributes for a group of j.parameter objects.
 
 Our conclusions concerning j.node :
 
