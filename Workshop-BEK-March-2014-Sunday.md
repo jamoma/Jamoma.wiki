@@ -29,6 +29,11 @@ After an hour break for lunch, we resumed discussion at 14:30. The first topic w
 
 Do we need integerArray at all? Earlier discussions suggests yes, but without very strong use cases. It’s not used much currently in 0.5.7, only for MIDI messages and channel setup in the sur.output~.module. Another possible use case came up: Describing pixel pairs in matrixes (.e.g. 100 120, and we probably want to describe them as integers). Porting DataspaceLib+FunctionLib+RampLib integration to Jamoma 0.6 doesn’t depend on this issue being solved first, we can do the same as we did in 0.5.7: first work on @type array, assuming only decimals, and later find/replace array => decimalArray and additionally implement integerArray. Nathan also raised the possibility that maybe we don’t need to distinguish between integer and integerArray if j.parameter and friends now internally use TTValue, as this can be expanded easily from single value to arrays. We’ll keep this discussion at the back of our minds while doing the run-though of C++ code.
 
+*Conclusion: in the short-term just do array*
+
+In the long-term, look at possible matrix type.
+In the long-term, look at possible harmonization of types between the core and the Max interface.
+
 ### j.node
 
 At 15:00, we shifted to [an issue that Pascal raised](https://github.com/jamoma/JamomaMax/issues/388) regarding priorities in models. The essential proposal is for a j.node object that would allow users to set attributes for a group of j.parameter objects.
