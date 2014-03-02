@@ -3,12 +3,17 @@
 * March 6: Jamoma BOD - How to administer the development effort and best structure workflow for the future?
 * March 7-9: Jamoma Core/C++ development
 
+## Day by day schedule
+
+
+
 ## Topics for discussions:
 
 ### Externals
 * Should we get rid of the leftmost outlet of j.parameter and friends?
 * With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. De we want to update/alter and maintain it, or should we rather disregard of it?
 * what about an object for adding attributes (such as priority and tags) to implicit nodes - see [#388](https://github.com/jamoma/JamomaMax/issues/388)
+* j.parameter - @type integerArray and decimalArray
 
 ### Models
 * Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
