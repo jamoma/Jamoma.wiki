@@ -64,3 +64,7 @@ hTudU5EauzMWmxR0yjddd0+mckTKUC
 </code></pre>
 
 Discussion was concluded at 16:00.
+
+## After discussions
+
+In previewing some of our topics for Monday, we determined that it was not desirable to [sync with the umbrella repository via scripting](https://github.com/jamoma/Jamoma/issues/120). Instead, we want to be better about syncing to the umbrella on the dev branch once a feature is complete. Since we also want to move the documentation up to the umbrella repository, when can then have it re-build whenever a new commit is made on the [dev branch of the umbrella repository](https://github.com/jamoma/Jamoma/tree/dev).
