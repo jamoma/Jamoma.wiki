@@ -21,8 +21,8 @@
 ### Externals
 * **DONE** * Should we get rid of the leftmost outlet of j.parameter and friends?  -> answer is NO (see Minutes)
 * With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. De we want to update/alter and maintain it, or should we rather disregard of it?
-* what about an object for adding attributes (such as priority and tags) to implicit nodes - see [#388](https://github.com/jamoma/JamomaMax/issues/388)
 * j.parameter - @type integerArray and decimalArray
+* what about an object for adding attributes (such as priority and tags) to implicit nodes - see [#388](https://github.com/jamoma/JamomaMax/issues/388)
 - A walk-through of how messages are being processed between nodes . and in the process we should add Doxygen wherever needed
 * see if we can reduce the number of attributes of j.parameter (or simplify the syntax)
 
