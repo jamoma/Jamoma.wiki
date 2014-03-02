@@ -55,7 +55,6 @@
 
 ### Maintenance
 * Update/clean out files from the Tools folder.
-* Develop a script that syncs the git umbrella repository to submodules regularly. [Issue 120](https://github.com/jamoma/Jamoma/issues/120)
 
 ### Server automation
 * Documenting the automation of nanoc rebuilds of Jamoma Web site
@@ -73,7 +72,7 @@ We need to agree on and adhere to best practise regarding:
 
 * Git
     - Correct workflow regarding git branches (across submodules)
-        - Would it be possible to create a ruby script that simplifies the process of updating the top-level repo when submodules are updated? Could that be automated? If so, would this be beneficial or not?
+        - Would it be possible to create a ruby script that simplifies the process of updating the top-level repo when submodules are updated? Could that be automated? If so, would this be beneficial or not? [Issue 120](https://github.com/jamoma/Jamoma/issues/120)
         -> Henrique: This might actually break the repository as the new submodule commits might break the parent repository, that is why its important to test it and then, "commit the submodule" on the parent repository, so it stays "locked" into a working version.
 
     - Should BOD minutes and other specifications be moved from Google Docs to GitHub wiki, so that we have it all in one and the same place (and so that it's publicly available, and linked to bug/feature issues, commits, etc )?
