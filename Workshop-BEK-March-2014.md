@@ -10,10 +10,10 @@
 * 1500 -> Coding
 * Evening : Dinner
 
-Sunday: j.parameter, views, 
-Monday: Workflow : Git, testing , doxygen
-Tueday:
-Wednesday:
+* Sunday: j.parameter, views, 
+* Monday: Workflow : Git, testing , doxygen
+* Tueday:
+* Wednesday:
 
 
 ## Topics for discussions:
