@@ -5,6 +5,15 @@
 
 ## Day by day schedule
 
+* 0900 - 1200 Coding
+* 1200 - 1500 Lunch + Discussions
+* 1500 -> Coding
+* Evening : Dinner
+
+Sunday: j.parameter, views, 
+Monday: Workflow : Git, testing , doxygen
+Tueday:
+Wednesday:
 
 
 ## Topics for discussions:
