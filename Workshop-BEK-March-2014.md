@@ -14,9 +14,10 @@
 * With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. De we want to update/alter and maintain it, or should we rather disregard of it?
 * what about an object for adding attributes (such as priority and tags) to implicit nodes - see [#388](https://github.com/jamoma/JamomaMax/issues/388)
 * j.parameter - @type integerArray and decimalArray
-- A walk-through of how messages are being processed between nodes
+- A walk-through of how messages are being processed between nodes . and in the process we should add Doxygen wherever needed
 
 ### Models
+* A walk-through of how to build models and views in Max - link this to updating tutorial for this topic
 * Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
 * How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html)
 * How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list
