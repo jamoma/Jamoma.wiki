@@ -38,6 +38,7 @@
 ** For remotes
 * What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views.
 * Freezing views or individual remotes - more generally, how to address remotes in a view ?
+* Priority-recalling j.remote and friends
 
 
 ### Video models
