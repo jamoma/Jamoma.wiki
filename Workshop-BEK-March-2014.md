@@ -24,6 +24,7 @@ Wednesday:
 * what about an object for adding attributes (such as priority and tags) to implicit nodes - see [#388](https://github.com/jamoma/JamomaMax/issues/388)
 * j.parameter - @type integerArray and decimalArray
 - A walk-through of how messages are being processed between nodes . and in the process we should add Doxygen wherever needed
+* see if we can reduce the number of attributes of j.parameter
 
 ### Models
 * A walk-through of how to build models and views in Max - link this to updating tutorial for this topic
