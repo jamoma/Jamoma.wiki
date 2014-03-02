@@ -64,6 +64,9 @@
 ## Future directions for development
 * Stian and Trond have started a wiki page for initial topics regarding how the user interaction experience with Jamoma models and views can be further improved in the future [here](https://github.com/jamoma/JamomaMax/wiki/User-interface-design-in-max)
 
+## Cross-platform concerns
+* Windows
+
 ## Jamoma BOD meeting:
 
 ### How do we administer the Jamoma project in the future?
