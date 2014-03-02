@@ -57,11 +57,13 @@
 
 ### Controlling models
 * How to monitor incoming messages to a model (or one specific j.message/j.parameter object). And related: Is j.message expected to produce output from the j.model object or not?
-* Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
-* Namespace selection round up for state storage (absolute vs relative storage, namespace selection)
 * The "Edit current state as text" popup menu item of views need to be discussed. This was initially developed for the purpose of being able to edit cues manually, but the functionality of this menu item in 0.6 has been changed, rendering it unusable for the original purpose.
+* See how this articulates with cues and presets
+* Théo proposes to rename j.cue to j.state
+* Namespace selection round up for state storage (absolute vs relative storage, namespace selection)
+* Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
 * Should the control inlets/outlets stay leftmost (and signal rightmost), when the Max convention is the reverse ? This is a problem with models implemented as externals, and a possible cause for confusion for newcomers. It also seems now the last possible time to change this (before long), as 0.6 already induces a lot of backwards-compatibility mayhem...
-* Should we discuss the [OSC query proposal](https://github.com/mrRay/OSCQueryProposal) ?
+* Should we discuss the [OSC query proposal](https://github.com/mrRay/OSCQueryProposal) ? (based on OSNIP)
 
 ### Documentation
 * Documentation and structuring of help patches
