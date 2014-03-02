@@ -1,20 +1,24 @@
 ## Schedule
+
+### General plan
+
 * March 2-5: Jamoma 0.6 development
 * March 6: Jamoma BOD - How to administer the development effort and best structure workflow for the future?
 * March 7-9: Jamoma Core/C++ development
 
-## Day by day schedule
+### Daily allocation of time
 
 * 0900 - 1200 Coding
 * 1200 - 1500 Lunch + Discussions
-* 1500 -> Coding
-* Evening : Dinner
+* 1500 - Resume Coding
+* Evening - Dinner
+
+### Minutes for each day
 
 * [Sunday](Workshop-BEK-March-2014-Sunday): j.parameter, views
-* Monday: Workflow : Git, testing , doxygen
-* Tueday:
+* Monday: Workflow, git, testing, doxygen
+* Tuesday:
 * Wednesday:
-
 
 ## Topics for discussions:
 
