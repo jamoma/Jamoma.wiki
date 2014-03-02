@@ -10,7 +10,7 @@
 * 1500 -> Coding
 * Evening : Dinner
 
-* Sunday: j.parameter, views
+* [Sunday](Workshop-BEK-March-2014-Sunday): j.parameter, views
 * Monday: Workflow : Git, testing , doxygen
 * Tueday:
 * Wednesday:
