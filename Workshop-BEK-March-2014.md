@@ -24,6 +24,8 @@
 
 ### Views
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
+** For the whole view (like in 0.5.7)
+** For remotes
 * What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views.
 * Freezing views or individual remotes - more generally, how to address remotes in a view ?
 
