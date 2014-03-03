@@ -36,18 +36,22 @@ We moved into an extended discussion about how to organize our submodules with t
     	
 _Conclusion:_ Reorganisation and any decision concerning reorganisations are postponed, so as not to further delay the release of 0.6. We will continue today’s practice, but change how releases are being tagged, in order to cater for parallel implementations:
 * We only tag the top Jamoma repository
-* Tags are to be labeld “Max/0.6.0.a29”. This way we can also have “Ruby/0.1.b23” etc.
+* Tags are to be labeled “Max/0.6.0.a29”. This way we can also have “Ruby/0.1.b23” etc.
 * Existing tags should be renamed accordingly
 
 ## Unit testing
 
-At about 15:15, Nathan presented the Unit testing based on his recent blog post
+At about 15:15, Nathan presented on the Unit testing. Most of this information is contained within [his recent blog post](http://www.jamoma.org/blog/2014-01-30-build-and-test/), but he was able to step through and show the individual elements that went into build and test. He was also able to talk about how individual libraries are configured to take advantage of the system and how one would configure new libraries when they are added the Core. 
 
-Tim showed how to debug Core Libraries and extensions
-* Edit Scheme
-* Set executable to Test 32 or Test 64
-* Set argument to “notest”
-* Make sure that this is not committed to the repository 
+Tim explained that the build and test would not be helpful in the event of a crash in the test. In this case, he showed the following steps to debug using schemes in Xcode:
+
+1. Start by creating a new target with the _External Build System_ option
+2. For this new target, change the _Info > Arguments_ from the default _$(ACTION)_ to _notest_
+3. Build the library
+4. Next create a new scheme for the project and edit it
+5. For this new scheme's settings, change the _Run > Info > Executable_ from the default of _None_ to choose either the compiled _test32_ or _test64_ which should be located in the project's build folder
+
+This should allow you to run the test, apply breakpoints and use the other debugging features in Xcode. For now, we should make sure that this setup is not committed to the repository, because it would defeat the purpose of integrating the build and test. We want these to remain linked so that we discover bugs as soon as possible. 
 
 ## Integration testing
 
