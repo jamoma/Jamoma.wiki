@@ -22,6 +22,8 @@
 
 ## Topics for discussions:
 
+**NPM** flags points to discuss that are Necessary for Porting Modules 
+
 ### Externals
 * **DONE** * Should we get rid of the leftmost outlet of j.parameter and friends?  -> answer is NO (see Minutes)
 * **DONE** what about an object for adding attributes (such as priority and tags) to implicit nodes - see [#388](https://github.com/jamoma/JamomaMax/issues/388) 
@@ -32,15 +34,15 @@
 
 ### Models
 * A walk-through of how to build models and views in Max - link this to updating tutorial for this topic
-* Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
-* How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html)
-* How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list
+* **NPM** Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
+* **NPM** How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html)
+* **NPM** ? How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list
 
 ### Views
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
-** For the whole view (like in 0.5.7)
-** For remotes
-* What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views.
+- For the whole view (like in 0.5.7)
+- For remotes
+* **NPM** ? What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views.
 * Freezing views or individual remotes - more generally, how to address remotes in a view ?
 * Priority-recalling j.remote and friends
 
@@ -50,8 +52,8 @@
 * Are the j.in and j.out objects generic enough to cater of all kinds in signals, including jit.matrix, jit.gl.textures, dictionaries, FTM data types, or do we somehow need to discriminate. If so, should the name of j.in and j.out be changed to reflect their scope (e.g. j.jit.in and j.jit.out) similar to how j.in~ and j.out~ only work with MSP audio signals?
 
 ### Surround models
-* Should surround models be renamed from the current sur.foo~.model to foo≈.model?
-* Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.** The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
+* **NPM** Should surround models be renamed from the current sur.foo~.model to foo≈.model?
+* **NPM** Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.** The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
 * [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512) also indicates a problem with AudioGraph graph construction and muting that need to be examined.
 * [JamomaCore issue #16](https://github.com/jamoma/JamomaCore/issues/16) indicates a problem with summing related to the front/back order of objects
 
@@ -62,7 +64,7 @@
 * Théo proposes to rename j.cue to j.state
 * Namespace selection round up for state storage (absolute vs relative storage, namespace selection)
 * Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
-* Should the control inlets/outlets stay leftmost (and signal rightmost), when the Max convention is the reverse ? This is a problem with models implemented as externals, and a possible cause for confusion for newcomers. It also seems now the last possible time to change this (before long), as 0.6 already induces a lot of backwards-compatibility mayhem...
+* **NPM** Should the control inlets/outlets stay leftmost (and signal rightmost), when the Max convention is the reverse ? This is a problem with models implemented as externals, and a possible cause for confusion for newcomers. It also seems now the last possible time to change this (before long), as 0.6 already induces a lot of backwards-compatibility mayhem...
 * Should we discuss the [OSC query proposal](https://github.com/mrRay/OSCQueryProposal) ? (based on OSNIP)
 
 ### Documentation
