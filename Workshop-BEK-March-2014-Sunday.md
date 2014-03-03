@@ -1,4 +1,4 @@
-# March 2
+# Sunday, 2 March
 
 __Present:__ Trond, Pascal, Adrian, Henrique, Théo, Nathan
 
@@ -28,11 +28,6 @@ It has been decided that the default behavior for the highlight feature is that 
 After an hour break for lunch, we resumed discussion at 14:30. The first topic was arrays, and whether to support/implement integerArray & decimalArray. The concern centered around the confusion between these two types and the idea that we could. A sidenote was made about the need to better document the [various datatypes in the tutorials](https://github.com/jamoma/JamomaMax/issues/531).
 
 Do we need integerArray at all? Earlier discussions suggests yes, but without very strong use cases. It’s not used much currently in 0.5.7, only for MIDI messages and channel setup in the sur.output~.module. Another possible use case came up: Describing pixel pairs in matrixes (.e.g. 100 120, and we probably want to describe them as integers). Porting DataspaceLib+FunctionLib+RampLib integration to Jamoma 0.6 doesn’t depend on this issue being solved first, we can do the same as we did in 0.5.7: first work on @type array, assuming only decimals, and later find/replace array => decimalArray and additionally implement integerArray. Nathan also raised the possibility that maybe we don’t need to distinguish between integer and integerArray if j.parameter and friends now internally use TTValue, as this can be expanded easily from single value to arrays. We’ll keep this discussion at the back of our minds while doing the run-though of C++ code.
-
-*Conclusion: in the short-term just do array*
-
-In the long-term, look at possible matrix type.
-In the long-term, look at possible harmonization of types between the core and the Max interface.
 
 ### j.node
 
@@ -73,3 +68,5 @@ Discussion was concluded at 16:00.
 ## After discussions
 
 In previewing some of our topics for Monday, we determined that it was not desirable to [sync with the umbrella repository via scripting](https://github.com/jamoma/Jamoma/issues/120). Instead, we want to be better about syncing to the umbrella on the dev branch once a feature is complete. Since we also want to move the documentation up to the umbrella repository, when can then have it re-build whenever a new commit is made on the [dev branch of the umbrella repository](https://github.com/jamoma/Jamoma/tree/dev).
+
+Tim joined us in the late afternoon after his flight arrived. He reviewed the minutes from earlier in the day and had the most to say about our discussion of integerArray & decimalArray. His determination was that in the short term, we should just do array (with it behaving like decimalArray). In the long-term, we should look at a possible matrix type and possible harmonization of types between the core and the Max interface.
