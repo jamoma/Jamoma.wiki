@@ -22,7 +22,7 @@
 
 ## Topics for discussions:
 
-**NPM** flags points to discuss that are Necessary for Porting Modules 
+**NPM** flags points to discuss that might be Necessary for Porting Modules 
 
 ### Externals
 * **DONE** * Should we get rid of the leftmost outlet of j.parameter and friends?  -> answer is NO (see Minutes)
