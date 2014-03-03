@@ -16,7 +16,7 @@
 ### Minutes for each day
 
 * [Sunday](Workshop-BEK-March-2014-Sunday): j.parameter, views
-* Monday: Workflow, git, testing, doxygen
+* [Monday](Workshop-BEK-March-2014-Monday): Workflow, git, testing, doxygen
 * Tuesday:
 * Wednesday:
 
