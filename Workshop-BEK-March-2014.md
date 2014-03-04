@@ -42,7 +42,7 @@
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
 - For the whole view (like in 0.5.7)
 - For remotes
-* **NPM ?**  What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views.
+* **DONE ?**  What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views. -> see j.gl.videoplane's inspector
 * Freezing views or individual remotes - more generally, how to address remotes in a view ?
 * Priority-recalling j.remote and friends
 
@@ -52,7 +52,7 @@
 * Are the j.in and j.out objects generic enough to cater of all kinds in signals, including jit.matrix, jit.gl.textures, dictionaries, FTM data types, or do we somehow need to discriminate. If so, should the name of j.in and j.out be changed to reflect their scope (e.g. j.jit.in and j.jit.out) similar to how j.in~ and j.out~ only work with MSP audio signals?
 
 ### Surround models
-* **NPM** Should surround models be renamed from the current sur.foo~.model to foo≈.model?
+* **DONE** Should surround models be renamed from the current sur.foo~.model to foo=.model? YES ! 
 * **NPM** Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.** The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
 * [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512) also indicates a problem with AudioGraph graph construction and muting that need to be examined.
 * [JamomaCore issue #16](https://github.com/jamoma/JamomaCore/issues/16) indicates a problem with summing related to the front/back order of objects
@@ -64,11 +64,11 @@
 * Théo proposes to rename j.cue to j.state
 * Namespace selection round up for state storage (absolute vs relative storage, namespace selection)
 * Interpolation between presets: Mechanism for setting when during the ramp non-scalar values are to change from A to B.
-* **NPM** Should the control inlets/outlets stay leftmost (and signal rightmost), when the Max convention is the reverse ? This is a problem with models implemented as externals, and a possible cause for confusion for newcomers. It also seems now the last possible time to change this (before long), as 0.6 already induces a lot of backwards-compatibility mayhem...
+* **DONE** Should the control inlets/outlets stay leftmost (and signal rightmost), when the Max convention is the reverse ? This is a problem with models implemented as externals, and a possible cause for confusion for newcomers. It also seems now the last possible time to change this (before long), as 0.6 already induces a lot of backwards-compatibility mayhem... -> YES !
 * Should we discuss the [OSC query proposal](https://github.com/mrRay/OSCQueryProposal) ? (based on OSNIP)
 
 ### Documentation
-* **NPM** Documentation and structuring of help patches -> should use arguments in help patchers modules ? (see discussion on the dev list)
+* **NPM** Documentation and structuring of help patches -> should we use arguments in help patchers modules ? (see discussion on the dev list)
 * Discuss the different method names (model:documentation/generate, model:reference/open) and potential unification of documentation/reference files (all in xml ?) and so on..
 * Further work on the web site
 * Question the different user bases/profiles of Jamoma for core objects/standard model libraries/modules… and determine which strategies we should implement, concerning different distributions, communication, documentation…  
