@@ -30,19 +30,19 @@
 * With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. Do we want to update/alter and maintain it, or should we rather disregard of it?
 - A walk-through of how messages are being processed between nodes . and in the process we should add Doxygen wherever needed
 * j.parameter - @type integerArray and decimalArray -> decisions are postponed to after the walk-through
-* see if we can reduce the number of attributes of j.parameter (or simplify the syntax)
+* See if we can reduce the number of attributes of j.parameter (or simplify the syntax)
 
 ### Models
 * A walk-through of how to build models and views in Max - link this to updating tutorial for this topic
 * **DONE** Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
 * **DONE** How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html) -> .L and .R for stereo modules (+ .Ls .Rs .C and .LFE for surround models), numbered for other , non-standard, cases
-* **DONE ?** How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list. -> conclusion is that it works the current way.
+* **DONE** How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list. -> conclusion is that it works the current way.
 
 ### Views
 * Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
 - For the whole view (like in 0.5.7)
 - For remotes
-* **DONE ?**  What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views. -> see j.gl.videoplane's inspector
+* **DONE**  What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views. -> see j.gl.videoplane's inspector
 * Freezing views or individual remotes - more generally, how to address remotes in a view ?
 * Priority-recalling j.remote and friends
 
@@ -93,7 +93,7 @@
 
 We need to agree on and adhere to best practise regarding:
 
-* Git
+* **DONE** Git
     - Correct workflow regarding git branches (across submodules)
         - Would it be possible to create a ruby script that simplifies the process of updating the top-level repo when submodules are updated? Could that be automated? If so, would this be beneficial or not? [Issue 120](https://github.com/jamoma/Jamoma/issues/120)
         -> Henrique: This might actually break the repository as the new submodule commits might break the parent repository, that is why its important to test it and then, "commit the submodule" on the parent repository, so it stays "locked" into a working version.
@@ -102,13 +102,13 @@ We need to agree on and adhere to best practise regarding:
      -> Henrique: Is multi-user editing something relevant?
 
 * Testing
-    - Development of unit tests
-    - Systematically running unit tests to ensure that new commits are "good" before merging new stuff to dev branch
-    - Development of integration tests
+    - **DONE** Development of unit tests
+    - **DONE** Systematically running unit tests to ensure that new commits are "good" before merging new stuff to dev branch
+    - **DONE** Development of integration tests
     - Systematically running integration tests to ensure that new commits are "good" before merging new stuff to dev branch
      -> Henrique: Sounds like we would like to have a guy like this: http://dploy.io
 
-* Doxygen
+* **DONE** Doxygen
     - Always properly Doxygen-documenting new files when they are added to one of the repos
     - Always properly Doxygen-documenting new variables, classes, methods, etc. when added to preexisting files
 * Best model for development cycles
