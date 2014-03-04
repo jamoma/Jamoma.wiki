@@ -68,7 +68,7 @@
 * Should we discuss the [OSC query proposal](https://github.com/mrRay/OSCQueryProposal) ? (based on OSNIP)
 
 ### Documentation
-* Documentation and structuring of help patches
+* **NPM** Documentation and structuring of help patches -> should use arguments in help patchers modules ? (see discussion on the dev list)
 * Further work on the web site
 * Question the different user bases/profiles of Jamoma for core objects/standard model libraries/modules… and determine which strategies we should implement, concerning different distributions, communication, documentation…  
 
