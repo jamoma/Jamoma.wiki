@@ -69,6 +69,7 @@
 
 ### Documentation
 * **NPM** Documentation and structuring of help patches -> should use arguments in help patchers modules ? (see discussion on the dev list)
+* Discuss the different method names (model:documentation/generate, model:reference/open) and potential unification of documentation/reference files (all in xml ?) and so on..
 * Further work on the web site
 * Question the different user bases/profiles of Jamoma for core objects/standard model libraries/modules… and determine which strategies we should implement, concerning different distributions, communication, documentation…  
 
