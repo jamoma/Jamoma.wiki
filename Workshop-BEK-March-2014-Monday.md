@@ -63,7 +63,18 @@ _Conclusion:_ We should begin the process of adapting [our current integration t
 
 ## Doxygen
 
-17:00 Nathan yo
+At 17:00, Nathan provided an review of [Doxygen](http://www.stack.nl/~dimitri/doxygen/) and the comments necessary to generate basic documentation via this utility. Using the [TTSampleMartix](https://github.com/jamoma/JamomaCore/blob/dev/DSP/library/includes/TTSampleMatrix.h) and [TTBuffer](https://github.com/jamoma/JamomaCore/blob/dev/DSP/library/includes/TTBuffer.h) as models, he pointed out seven key tags necessary for consistent Doxygen headers across Jamoms:
+
+	* @file - identifies the file as a module that Doxygen should process
+	* @ingroup - contains a tag representing the library or extension
+	* @brief - single sentence typically starting by the module name
+	* @details - longer description that may be several sentences
+	* @seealso - a list of related modules that you wish to link to
+	* @authors - persons who have made significant conrtibutions to the module
+	* @copyright - a failure consistent BSD licences description
+	 
+
+Tim pointed out that these comments now generate hints inside of Xcode 5 because of new integration, which makes them even more useful while coding. For this reason, developers should be should to add Doxygen comments when creating new classes or making extensive reviews of existing classes. We agreed that taking time to add Doxygen comments to classes is a worthwhile activity and that we should either add them while working or create a ticket to record the need in a specific file.
 
 Discussion was concluded at 17:30.
 
