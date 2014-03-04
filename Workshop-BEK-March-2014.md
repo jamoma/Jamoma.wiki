@@ -68,7 +68,7 @@
 * Should we discuss the [OSC query proposal](https://github.com/mrRay/OSCQueryProposal) ? (based on OSNIP)
 
 ### Documentation
-* **NPM** Documentation and structuring of help patches -> should we use arguments in help patchers modules ? (see discussion on the dev list)
+* **DONE** Documentation and structuring of help patches -> should we use arguments in help patchers modules ? (see discussion on the dev list). We devised an improved way of managing automatic naming/instancing of modules without an argument. Adrian will create a ticket 
 * Discuss the different method names (model:documentation/generate, model:reference/open) and potential unification of documentation/reference files (all in xml ?) and so on..
 * Further work on the web site
 * Question the different user bases/profiles of Jamoma for core objects/standard model libraries/modules… and determine which strategies we should implement, concerning different distributions, communication, documentation…  
