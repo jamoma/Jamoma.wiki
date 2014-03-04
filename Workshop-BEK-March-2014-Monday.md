@@ -55,7 +55,11 @@ This should allow you to run the test, apply breakpoints and use the other debug
 
 ## Integration testing
 
-After a short break, we re-started at 16:20 with a presentation by Tim about his work for Cycling74 to develop integration testing for Max.
+After a short break, we re-started at 16:20 with a presentation by Tim about his work for Cycling74 to develop an integration testing solution for Max. Using a package distributed to those in attendance, he demonstrated the automated testing suite they hope to soon make the preferred method for reporting bugs. The _oscar_ extension provides the basis for several externals that show up in Max, including the _test.assert_ object.
+
+Although this work is currently in beta, it is likely to become the preferred way to report bugs within Max. Tim described the advantages of this system, including the ability of the patch to document the user's expectations for an object. Additionally, the results of these integration tests are recorded into an SQL database, which makes it possible to query the results in unique ways. 
+
+_Conclusion:_ We should begin the process of adapting [our current integration tests](https://github.com/jamoma/JamomaMax/tree/master/Jamoma/patchers/integrationTests) to his new method because of its support by Cycling74. 
 
 ## Doxygen
 
