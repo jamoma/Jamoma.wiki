@@ -120,7 +120,7 @@ We need to agree on and adhere to best practise regarding:
 * Management of issue trackers
     - Some of our issue lists are getting long and need pruning. What processes can we put in place for removing "stale" items? Who decides when an issue has gone stable?
     - Management of tags and milestones
-* Submodule  and folder structures
+* **DONE** Submodule  and folder structures
     - Can JamomaTest be integrated into JamomaMax, reducing the number of submodules by one?
     - Can JamomaDocumentation be integrated into top level repo, reducing the number of submodules by one?
     - What's best practise for where JamomaCore iOS Xcode projects go, and how are they to be named? Currently some DSP extentions have Xcode projects with OSX as well as iOS targets, and others have only iOS. This should be harmonised.
