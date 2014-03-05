@@ -22,38 +22,36 @@
 
 ## Topics for discussions:
 
-**NPM** flags points to discuss that might be Necessary for Porting Modules 
-
 ### Externals
-* **DONE** * Should we get rid of the leftmost outlet of j.parameter and friends?  -> answer is NO (see Minutes)
+* **DONE** Should we get rid of the leftmost outlet of j.parameter and friends?  -> answer is NO (see Minutes)
 * **DONE** what about an object for adding attributes (such as priority and tags) to implicit nodes - see [#388](https://github.com/jamoma/JamomaMax/issues/388) 
-* With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. Do we want to update/alter and maintain it, or should we rather disregard of it?
-- A walk-through of how messages are being processed between nodes . and in the process we should add Doxygen wherever needed
+* **DONE** With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. Do we want to update/alter and maintain it, or should we rather disregard of it?
+* **DONE** A walk-through of how messages are being processed between nodes . and in the process we should add Doxygen wherever needed
 * j.parameter - @type integerArray and decimalArray -> decisions are postponed to after the walk-through
 * See if we can reduce the number of attributes of j.parameter (or simplify the syntax)
 
 ### Models
-* A walk-through of how to build models and views in Max - link this to updating tutorial for this topic
+* **Friday** A walk-through of how to build models and views in Max - link this to updating tutorial for this topic
 * **DONE** Interfacing with models hard-coded in C++. The noise~.model is an example of this, ref discussion in JamomaMax issue [#343](https://github.com/jamoma/JamomaMax/issues/343)
 * **DONE** How do we label in~ and out~ instances in models? Ref [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/in-1-or-in-left-td7580422.html) -> .L and .R for stereo modules (+ .Ls .Rs .C and .LFE for surround models), numbered for other , non-standard, cases
 * **DONE** How do we disable some but not all audio amenities in a model (not in the view), ref. [this discussion](http://jamoma-forums-mailing-lists.3076123.n2.nabble.com/disable-mix-from-crossfade-module-tp7580395.html;cid=1386260682717-96) on the devel-list. -> conclusion is that it works the current way.
 
 ### Views
-* Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
-- For the whole view (like in 0.5.7)
-- For remotes
+* **DONE** Highlight feature in views - demo of functionality in 0.6, and ensuring that we also keep the functionality that was implemented for 0.5.7.
+    - For the whole view (like in 0.5.7)
+    - For remotes
 * **DONE**  What will be the best practice for reusing parts of views in a similar way to how models can be embedded in models? The OpenGL models (e.g., model.videoplane and friends) are examples of where it makes sense to have views within views. -> see j.gl.videoplane's inspector
 * Freezing views or individual remotes - more generally, how to address remotes in a view ?
 * Priority-recalling j.remote and friends
 
 
 ### Video models
-* Freeze and preview buttons do not work in video models, ref JamomaMax issues [522](https://github.com/jamoma/JamomaMax/issues/522) and [523](https://github.com/jamoma/JamomaMax/issues/523)
-* Are the j.in and j.out objects generic enough to cater of all kinds in signals, including jit.matrix, jit.gl.textures, dictionaries, FTM data types, or do we somehow need to discriminate. If so, should the name of j.in and j.out be changed to reflect their scope (e.g. j.jit.in and j.jit.out) similar to how j.in~ and j.out~ only work with MSP audio signals?
+* **DONE** Freeze and preview buttons do not work in video models, ref JamomaMax issues [522](https://github.com/jamoma/JamomaMax/issues/522) and [523](https://github.com/jamoma/JamomaMax/issues/523)
+* **DONE** Are the j.in and j.out objects generic enough to cater of all kinds in signals, including jit.matrix, jit.gl.textures, dictionaries, FTM data types, or do we somehow need to discriminate. If so, should the name of j.in and j.out be changed to reflect their scope (e.g. j.jit.in and j.jit.out) similar to how j.in~ and j.out~ only work with MSP audio signals?
 
 ### Surround models
 * **DONE** Should surround models be renamed from the current sur.foo~.model to foo=.model? YES ! 
-* **NPM** Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.** The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
+* **DONE** Trond believes that we need j.in≈ and j.out≈ externals. These work the same way on AudioGraph signals as j.in~ and j.out~ does on MSP signals. The new sur.limiter~ model is a useful example for when this might be useful. **This needs to be fully implemented before Theo leaves.** The design of these with respect to muting, bypassing, gain and mixing need to be discussed. Quite a few spatialisation models are mixing signals using various spatialisation algorithms. Even though the models have audio in and out, it does not make any sense to mix wet and dry, or to bypass the model. Ref [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512)
 * [JamomaMax issue 512](https://github.com/jamoma/JamomaMax/issues/512) also indicates a problem with AudioGraph graph construction and muting that need to be examined.
 * [JamomaCore issue #16](https://github.com/jamoma/JamomaCore/issues/16) indicates a problem with summing related to the front/back order of objects
 
@@ -70,15 +68,15 @@
 ### Documentation
 * **DONE** Documentation and structuring of help patches -> should we use arguments in help patchers modules ? (see discussion on the dev list). We devised an improved way of managing automatic naming/instancing of modules without an argument -> [#537](https://github.com/jamoma/JamomaMax/issues/537) 
 * **NEEDS THEO** Discuss the different method names (model:documentation/generate, model:reference/open) and potential unification of documentation/reference files (all in xml ?) and so on..
-* Further work on the web site
-* Question the different user bases/profiles of Jamoma for core objects/standard model libraries/modules… and determine which strategies we should implement, concerning different distributions, communication, documentation…  
+* **DONE** Further work on the web site
+* **DONE** Question the different user bases/profiles of Jamoma for core objects/standard model libraries/modules… and determine which strategies we should implement, concerning different distributions, communication, documentation…  
 
 ### Maintenance
-* Update/clean out files from the Tools folder.
+* **DONE** Update/clean out files from the Tools folder.
 
 ### Server automation
-* Documenting the automation of nanoc rebuilds of Jamoma Web site
-* Completing (if it's not complete already) and document the automation of Doxygen compiling on a regular basis. As this documentation depends on updates to all of the repositories, we might want to consider if it either is to happen when master branch of top-level repo is updated, or if it is to be scheduled, e.g. nightly.
+* **DONE** Documenting the automation of nanoc rebuilds of Jamoma Web site
+* **DONE** Completing (if it's not complete already) and document the automation of Doxygen compiling on a regular basis. As this documentation depends on updates to all of the repositories, we might want to consider if it either is to happen when master branch of top-level repo is updated, or if it is to be scheduled, e.g. nightly.
 * Automate and document release builds as well as nightly developer builds 
 
 ## Future directions for development
