@@ -1,4 +1,8 @@
-## Instance Naming
+# Wednesday, 5 March
+
+__Present:__ Trond, Pascal, Adrian, Tim, Théo, Nathan, Henrique
+
+## Early afternoon: Instance Naming
 
 Cases:
 * You manually name every instance of every model with a truly unique identifier every time and never open 2 copies of the same patch, then you have no problems with instance naming.  This case presents no issues.
@@ -15,3 +19,13 @@ Brainstorming Implementation Details:
 * Another place we could save state is by using the varname attribute of the abstraction's box.
 * If we use varname and we can provide the name as an argument (as we do now) then one could potentially end up with a conflict between the two. If we separate the issues however, we could possibly only use the varname when no argument is provided. Perhaps it would always reflect the current name but just not change the behavior on load unless there is no arg?
 * We could also investigate using instance attributes to avoid the varname because there could be some conflict with varname auto-updating when you duplicate models and such.
+
+## Late Afternoon: Code review of Jamoma Modular
+
+Theo lead us through the C++ choreography involved in a simple patch using Modular.
+
+## Evening: Review of agenda items
+
+Trond has promised to type notes later
+
+Discussion was concluded at 19:00
