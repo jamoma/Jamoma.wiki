@@ -18,7 +18,7 @@
 * [Sunday](Workshop-BEK-March-2014-Sunday): j.parameter, views
 * [Monday](Workshop-BEK-March-2014-Monday): Workflow, git, testing, doxygen
 * Tuesday:
-* Wednesday:
+* [Wednesday]:
 
 ## Topics for discussions:
 
