@@ -28,7 +28,7 @@
 * **DONE** With the model-view-controller separation in 0.6, is j.paramui now an anachronism? If this object is to make sense, it should rather be a j.remoteui. Do we want to update/alter and maintain it, or should we rather disregard of it?
 * **DONE** A walk-through of how messages are being processed between nodes . and in the process we should add Doxygen wherever needed
 * j.parameter - @type integerArray and decimalArray -> decisions are postponed to after the walk-through
-* See if we can reduce the number of attributes of j.parameter (or simplify the syntax)
+* See if we can reduce the number of attributes of j.parameter (or simplify the syntax). See [discussion on redmine](http://redmine.jamoma.org/projects/modular/wiki/Oddities_of_Jamoma_05#Attributes)
 
 ### Models
 * **Friday** A walk-through of how to build models and views in Max - link this to updating tutorial for this topic
