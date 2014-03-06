@@ -1,0 +1,113 @@
+# Thursday, 6 March
+
+__Present:__ Trond, Adrian, Tim, Theo, Nathan, Henrique (after updates)
+
+##Updates
+
+We began at 10:15 with individual updates on what we have been working on during our time in Bergen. Nathan described his work on the Ruby build script over the last two days ([Core Issue #210](https://github.com/jamoma/JamomaCore/issues/210)). All this should enable cross platform compilation while still maintaining a single YAML file of the dependencies.
+
+Theo has worked on re-naming _j.remote_, has setup a Core test application, and implementing other changes that were discussed during that last few days. 
+
+Tim worked almost exclusively on getting Windows version to build (in collaboration with Theo). This begged the question: After the workshop, who will take responsibility for the Windows build? Theo said that Laurent Garnier of [Blue Yeti](http://www.blueyeti.fr/Home.html) will be working here, but he needs to be check regularly against the latest changes especially in the build scripts. It is great they have interest in Windows, but we ideally would like them to take responsibility for a public build and not just one they use themselves.
+
+Adrian has been porting a module that is done, but still working on the corresponding help patch. He is also working on a javascript that will allow Max windows to be linked on the screen and have them work like a consistent interface.
+
+Pascal has been updating modules and models based on decisions made during the workshop.
+
+Trond has been working on various things, mostly running the workshop and authoring a few blog posts.
+
+_Henrique arrived after updates so we did not hear from him directly, but he has automated several aspects of the workflow between Github and the BEK servers._
+
+##Workflow
+
+__MORE WORK NEEDED IN THIS SECTION__
+
+About 10:30 we returned to the [BOD section](https://github.com/jamoma/Jamoma/wiki/Workshop-BEK-March-2014#wiki-jamoma-bod-meeting) of our initial agenda. 
+defer decision on integration testing
+brief recap of Doxygen
+make it easier to get developers on board, possible PhD students
+
+future development needs to emphasize incremental changes
+- we also have a habit to start changes, but not finish them (extended discussion here)
+- when discussing major new features and changes, we need to discuss not only specifications and implementation, but also _how_ we are to go about
+
+Guidelines going forward:
+
+- milestones need to be achievable, therefore __smaller__
+- primarily focus on milestones and sometimes let fires burn 
+- sprints will be coordinated at board meetings
+- Trond as project manager
+- one purpose of this is to protect especially Tim and Théo from multitasking craze
+- two kinds of meetings: sprint-related and proper BOD relating to the larger and long term/strategic development. The latter needs to have a general attendance, and need to strive for decisions based on consensus.
+- board meetings must be at least every second month and have a defined agenda in advance
+
+Version numbering: is this 0.6 or 1.0? -> 0.6 for now
+- reference to [this resource](http://semver.org)
+- We need to think of version number separately for each development effort: Core and the various implementations. Tagging practice has been changed to cater for this.
+- Let’s think of 0.6 as last before 1.0 and define certain milestones as in 0.6 and those for 0.6 to 1.0 transition
+
+At 11:00 we transition to Issue tracking
+Trond gave an overview of how he has reorganized the tagging and milestones on Github
+Trond will take the lead on organizing sprints via milestones
+
+##Attributes
+
+At 11:15, we transitioned to the need to review our standard set of attributes in Jamoma Max. Our starting point was an [old set of notes on redmine](http://redmine.jamoma.org/projects/modular/wiki/Oddities_of_Jamoma_05#Attributes). It does not look there is anything to eliminate in the list, but consensus was that several things could be clarified through re-naming.
+
+General themes that drove individual decisions:
+
+- favor convention over configuration
+- the syntax should be simpler
+- the mixture of slashes and colons in absolute addresses creates confusion
+
+The following summary of our discussion was recorded by Trond:
+
+
+	@type 						stays
+	
+	@ramp/drive					<extended discussion>
+	@ramp/function
+	
+	@repetitions/filter			<discussion without decisions>
+	
+	@range/bounds				=> bounds
+	@range/clipmode          	=> clipmode
+	
+	@description				stays
+	
+	@value/stepsize				=> stepsize
+	@value/default				=> default
+	@value						stays
+	
+	@dataspace					<extended discussion>
+	@dataspace/unit				=> unit
+	@dataspace/unit_internal	(defaults to unit)
+	
+	Current ambiguities:		midi(time) => midinote 
+								midi(gain) => midigain
+	                        
+	@priority					stays
+
+
+For _ramp_:
+
+- Would "@ramp 1" is a possible simplification of "@ramp/drive"? No agreements.
+- Should default behavior for decimal be ramp-enabled? What about for integer and for array?
+- General feeling that "ease" would be a better name than "ramp" because of its connections. We would then look at expanding functions to include things [Penner equations](https://github.com/jesusgollonet/ofpennereasing).
+
+For _dataspace_:
+
+- We agreed to make an implicit declaration of the dataspace depending on the _unit_ used. We then need to make sure that all unit names are unique, as there is currently some overlap between midi and gain (see note above about midi time & gain).
+- If possible, the proposal would be to have the dataspace only change at the object instantiation. This would mean it would be impossible to send something in Hz after you have set a dataspace to gain.
+- We would need the ability to set the _unit_internal_ used for calculations separately from the _unit_ that is input and output.
+
+Other notes:
+
+- _repetitions/filter_ - There is a general feeling that this is too long, but we have no good alternatives at present.
+- accessing attributes of attributes - We need to have it working for 0.6, but we can create a more elegant interaction after 0.6.
+
+##Morning Wrap-up
+
+With 10 minutes remaining, we made a quick review of agenda items and found that we have touched on most things. We agreed that our discussion of the [OSC query proposal](https://github.com/mrRay/OSCQueryProposal) will need a larger block of time than we will have available today.
+
+Discussion was adjourned at 12:00, but we may resume later at 15:00.
