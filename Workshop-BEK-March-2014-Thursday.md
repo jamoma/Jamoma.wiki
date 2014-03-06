@@ -20,35 +20,29 @@ _Henrique arrived after updates so we did not hear from him directly, but he has
 
 ##Workflow
 
-__MORE WORK NEEDED IN THIS SECTION__
+About 10:30 we returned to the [BOD section](https://github.com/jamoma/Jamoma/wiki/Workshop-BEK-March-2014#wiki-jamoma-bod-meeting) of our initial agenda. We settled into a discussion on workflow and how we can improve things for ourselves to make development more rewarding and hopefully encourage more developers to get on board.
 
-About 10:30 we returned to the [BOD section](https://github.com/jamoma/Jamoma/wiki/Workshop-BEK-March-2014#wiki-jamoma-bod-meeting) of our initial agenda. 
-defer decision on integration testing
-brief recap of Doxygen
-make it easier to get developers on board, possible PhD students
+Issues raised:
 
-future development needs to emphasize incremental changes
-- we also have a habit to start changes, but not finish them (extended discussion here)
-- when discussing major new features and changes, we need to discuss not only specifications and implementation, but also _how_ we are to go about
+- Too often we gravitate toward big changes. Future development needs to emphasize more incremental changes.
+- We also have a habit of starting changes, but not finishing them. We need to have greater accountability and collaboration to make sure things are followed through to completion.
+- When discussing major new features and changes, we need to discuss not only specifications and implementation, but also _how_ we intense to implement them.
 
 Guidelines going forward:
 
-- milestones need to be achievable, therefore __smaller__
-- primarily focus on milestones and sometimes let fires burn 
-- sprints will be coordinated at board meetings
-- Trond as project manager
-- one purpose of this is to protect especially Tim and Théo from multitasking craze
-- two kinds of meetings: sprint-related and proper BOD relating to the larger and long term/strategic development. The latter needs to have a general attendance, and need to strive for decisions based on consensus.
-- board meetings must be at least every second month and have a defined agenda in advance
+- Milestones need to be achievable, therefore _smaller_. Probably 12 to 15 issues per milestone.
+- Primarily focus should be on milestones, which means sometimes we let "fires burn". One purpose of this is to protect Tim and Théo from being pulled in too many directions.
+- We will have two kinds of meetings: sprint-related and proper BOD relating to the larger and long term/strategic development. The latter needs to have a general attendance, and need to strive for decisions based on consensus.
+- Sprints should be coordinated at board meetings, then continue via meetings and communications with smaller teams.
+- Board meetings must be at least every second month and have a defined agenda in advance.
 
-Version numbering: is this 0.6 or 1.0? -> 0.6 for now
-- reference to [this resource](http://semver.org)
-- We need to think of version number separately for each development effort: Core and the various implementations. Tagging practice has been changed to cater for this.
-- Let’s think of 0.6 as last before 1.0 and define certain milestones as in 0.6 and those for 0.6 to 1.0 transition
+We discussed version numbering and spent some time considering whether this is version 0.6 or 1.0? Ultimately, we decided this is 0.6. Some elements of the discussion:
 
-At 11:00 we transition to Issue tracking
-Trond gave an overview of how he has reorganized the tagging and milestones on Github
-Trond will take the lead on organizing sprints via milestones
+- Pascal pointed to this reference to [this resource](http://semver.org) on version numbering. General feeling that things should be more tidy for 1.0.
+- We need to think of version number separately for each submodule: Core and the various implementations. Our tagging practice has been changed to cater for this.
+- Let’s start to think of 0.6 as last version before 1.0. We can then define certain milestones as "before 0.6" or "0.6 to 1.0 transition".
+
+At 11:00, we transitioned to Issue tracking. Trond gave an overview of how he has reorganized the [labels and milestones on Github](https://github.com/jamoma/JamomaCore/issues?page=1&state=open). We agreed that Trond should act as the overall Jamoma project manager and will take the lead on organizing meetings and sprints via Github milestones.
 
 ##Attributes
 
