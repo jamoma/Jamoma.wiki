@@ -109,6 +109,7 @@ We need to agree on and adhere to best practise regarding:
 * **DONE** Doxygen
     - Always properly Doxygen-documenting new files when they are added to one of the repos
     - Always properly Doxygen-documenting new variables, classes, methods, etc. when added to preexisting files
+
 * Best model for development cycles
     - How can future development happen in many small incremental steps that avoids "breaking everything" the way we have experienced over and over again?
      -> Henrique: Long, boring and potentially useful: http://nvie.com/posts/a-successful-git-branching-model/
@@ -120,6 +121,7 @@ We need to agree on and adhere to best practise regarding:
 * Management of issue trackers
     - Some of our issue lists are getting long and need pruning. What processes can we put in place for removing "stale" items? Who decides when an issue has gone stable?
     - Management of tags and milestones
+
 * **DONE** Submodule  and folder structures
     - Can JamomaTest be integrated into JamomaMax, reducing the number of submodules by one?
     - Can JamomaDocumentation be integrated into top level repo, reducing the number of submodules by one?
