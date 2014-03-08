@@ -20,6 +20,8 @@
 * Tuesday: [Changes to prepare for 0.6](http://www.jamoma.org/blog/2014-03-04-Ch-ch-ch-ch-Changes/) including [swapping outlets](http://www.jamoma.org/blog/2014-03-04-swapping_inlet&outlet_order/) and [renaming tags](http://www.jamoma.org/blog/2014-03-04-renaming-tags/)
 * [Wednesday](Workshop-BEK-March-2014-Wednesday): instance naming, code review of Modular, misc agenda items
 * [Thursday](Workshop-BEK-March-2014-Thursday): windows build, workflow, version roadmap, attributes
+* Friday: smaller break-out discussions and individual work
+* Saturday: lunch at [Panorama](http://www.panoramahotell.no/en/restaurant-bar/#.UxulOuddWC4) and afternoon hike up [Fjell Fortress](http://en.wikipedia.org/wiki/Fjell_Fortress)
 
 ## Topics for discussions:
 
