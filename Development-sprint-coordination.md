@@ -1,4 +1,4 @@
-h2. A number of upcoming sprints in no particular order
+## A number of upcoming sprints in no particular order
 
 These will be further coordinated and syncronised in upcoming BOD meetings etc.
 
