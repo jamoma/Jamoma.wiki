@@ -5,6 +5,10 @@ These will be further coordinated and syncronised in upcoming BOD meetings etc.
 * Max:
     * C++ development
         * Finalising critical externals functionalities for 0.6
+            - j.in%, j.out%
+            - j.in=, j.out=
+            - j.node
+            - j.parameter renamed j.attribute
         * Reimplement rampinp + function + dataspace support
     * Porting
         * Ensuring that all audio modules are ported
@@ -20,5 +24,6 @@ These will be further coordinated and syncronised in upcoming BOD meetings etc.
         * camelCase => under_score renaming
         * j.parameter => j.attribute
         * sur.something~˙ => something=
+        * Conclude on reviewing/simplification of attributes for j.attribute and friends
 * Core
     * Getting rid of deprecation warnings throughout
