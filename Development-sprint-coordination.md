@@ -13,5 +13,7 @@ These will be further coordinated and syncronised in upcoming BOD meetings etc.
     * Ensuring that all components are ported
     * Finalising critical externals functionalities for 0.6
     * Reimplement rampinp + function + dataspace support
+    * camelCase => under_score renaming
+    * j.parameter => j.attribute
 * Core
     * Getting rid of deprecation warnings throughout
