@@ -3,7 +3,7 @@
 These will be further coordinated and syncronised in upcoming BOD meetings etc.
 
 * Jamoma (umbrella)
-    * Buold-script sprint
+    * Build-script sprint
 * Max:
     * C++ development
         * Finalising critical externals functionalities for 0.6
@@ -29,7 +29,6 @@ These will be further coordinated and syncronised in upcoming BOD meetings etc.
         * Conclude on reviewing/simplification of attributes for j.attribute and friends
 * Core
     * Getting rid of deprecation warnings throughout
-
 * Implementation
     * Fork [wld-ol](https://github.com/olilarkin/wdl-ol) and set up for development using JamomaCore. This implementation could replace current VST and AudioGraph implementations.
     * Using JamomaCore with OpenFrameworks, as a start this could be for development relating to SpatDIF.
