@@ -6,7 +6,7 @@
 
 ### Daily allocation of time
 
-* 0900 - 1200 Coding
+* 0900 - 1300 Coding
 * 1300 - 1500 Lunch + Discussions
 * 1500 - Resume Coding
 * Evening - Dinner
