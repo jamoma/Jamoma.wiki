@@ -15,4 +15,4 @@ here are the topics :
 
 * **tuesday** : not sure… it certainly depends of the conclusion of monday discussion.
 
-* **wednesday** : it could be a nice to make a Jamoma Release to announce the new Score module and j.score external.
+* **wednesday** : it could be a nice to make a Jamoma Release to announce the new Score module and j.score external. Make a windows release seems also possible (and some people from Bilbao could test it)
