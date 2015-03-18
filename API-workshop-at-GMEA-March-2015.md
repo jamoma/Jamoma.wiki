@@ -4,7 +4,7 @@ with :
 * Théo
 
 the main objective of the 3 days is to make a draft for a C++ Jamoma API : 
-* for what Jamoma is made for ?
+* what is Jamoma made for ?
 * what services Jamoma provides ?
 * how to ease the use of Jamoma in a C++ code (without learning the Jamoma language) ?
 
