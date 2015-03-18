@@ -10,13 +10,13 @@ the main objective of the 3 days is to make a draft for a C++ Jamoma API :
 
 here are the topics :
 * monday morning : make a quick overview of the last development made in OSSIA to get Trond in touch : 
-* * i-score 0.3, 
-* * j.score, 
-* * i-score_player, 
-* * API Editor and Network.
+** i-score 0.3, 
+** j.score, 
+** i-score_player, 
+** API Editor and Network.
 
 * monday afternoon : discussion about Jamoma API
-* * should we plan a Skype with Tim and Jean-Michael also ?
+** should we plan a Skype with Tim and Jean-Michael also ?
 
 * thursday : not sure… it certainly depends of the conclusion of monday discussion.
 
