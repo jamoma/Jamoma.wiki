@@ -7,6 +7,7 @@ the main objective of the 3 days is to make a draft for a C++ Jamoma API :
 * what is Jamoma made for ?
 * what services Jamoma provides ?
 * how to ease the use of Jamoma in a C++ code (without learning the Jamoma language) ?
+** Regarding this last point, I'd like to suggest "Effective Modern C++" by Scott Meyers as mandatory reading.  The video @ http://channel9.msdn.com/Events/GoingNative/2013/Opening-Keynote-Bjarne-Stroustrup is also good, particularly thinking about RAII. It will be difficult to have a conversation without some common basis on which to base any discussions. [tap]
 
 here are the topics :
 * **monday morning** : make a quick overview of the last development made in OSSIA to get Trond in touch (i-score 0.3, j.score, i-score_player, API Editor and Network).
