@@ -13,6 +13,7 @@ Release build on OS X with full package :
     mkdir build
     cd build
     cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=x86_64;i386 -DBUILD_JAMOMAMAX:Bool=True ../Jamoma 
+    make package -j4
 
 ### Build tree
 CMake is not a build system per se, but more a meta-build system, in the sense that CMake's work is to generate platform-specific build scripts, in the format chosen by the user.
