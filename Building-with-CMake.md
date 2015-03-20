@@ -6,7 +6,8 @@ The minimal CMake version required is 3.0.
 ## CMake basics
 ### Reference
 
-Release build on OS X with full package  :  
+Release build on OS X with full package :  
+
     git clone https://github.com/Jamoma/Jamoma
     # ...[clone Core & Implementations/Max, switch everything to dev]...
     mkdir build
