@@ -58,6 +58,10 @@ For instance :
     cmake -DCMAKE_BUILD_TYPE=Debug [...]
     cmake -DCMAKE_BUILD_TYPE=Release [...]
 
+### JamomaMax
+
+    cmake -DBUILD_JAMOMAMAX:Bool=True [...]
+
 ### Code coverage 
 This requires gcov, lcov, and a Debug build.
 
