@@ -12,7 +12,7 @@ Release build on OS X with full package :
     # ...[clone Core & Implementations/Max, switch everything to dev]...
     mkdir build
     cd build
-    cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=x86_64;i386 -DBUILD_JAMOMAMAX:Bool=True ../Jamoma 
+    cmake -DCMAKE_BUILD_TYPE=Release "-DCMAKE_OSX_ARCHITECTURES=x86_64;i386" -DBUILD_JAMOMAMAX:Bool=True ../Jamoma 
     make package -j4
 
 ### Build tree
