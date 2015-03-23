@@ -20,6 +20,6 @@ here are the topics :
 
 other topics : 
 * do a step thru the debugger for j.parameter to understand the wrapper mechanism : done.
-* look at the type method for TTData.
+* look at the type method for TTData : done.
 * integration test
 * prepare Thursday presentation
