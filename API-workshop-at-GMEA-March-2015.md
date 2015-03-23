@@ -23,3 +23,5 @@ other topics :
 * look at the type method for TTData : done.
 * integration test
 * prepare Thursday presentation
+* using dataspace and ramp with i-score
+* type
