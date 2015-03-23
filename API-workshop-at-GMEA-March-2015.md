@@ -19,7 +19,7 @@ here are the topics :
 * **wednesday** : it could be nice to make a Jamoma Release to announce the new Score module and j.score external. Make a windows release seems also possible (and some people from Bilbao could test it)
 
 other topics : 
-* do a step thru the debugger for j.parameter to understand the wrapper mechanism.
+* do a step thru the debugger for j.parameter to understand the wrapper mechanism : done.
 * look at the type method for TTData.
 * integration test
 * prepare Thursday presentation
