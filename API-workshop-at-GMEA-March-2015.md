@@ -22,6 +22,7 @@ The main objective of the 3 days is to make a draft for a C++ Jamoma API :
 ## Tuesday
 * **DONE:** Take a look at the Terminal-based i-score_player.
 * Continue looking into ideas for API Editor and Network
+* **DONE:** Make plans for how to break everything
 * j.parameter dataspace and ramp lib: Make it work with type array as well.
 * Start planning presentation for Thursday.
 
