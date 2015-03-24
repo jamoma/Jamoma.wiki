@@ -21,6 +21,8 @@ The main objective of the 3 days is to make a draft for a C++ Jamoma API :
 
 ## Tuesday
 * j.parameter dataspace and ramp lib: Make it work with type array as well.
+* Continue looking into ideas for API Editor and Network, as well as the i-score_player.
+* Start planning presentation for Thursday.
 
 ## Wednesday
 * it could be nice to make a Jamoma Release to announce the new Score module and j.score external. Make a windows release seems also possible (and some people from Bilbao could test it)
