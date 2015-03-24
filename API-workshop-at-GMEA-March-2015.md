@@ -27,9 +27,9 @@ The main objective of the 3 days is to make a draft for a C++ Jamoma API :
 
 ## Saturday
 * a BOD meeting with Mathieu, Pascal, Julien, Trond and Théo to discuss:
-** Help patchers for the minimal Max distro
-** Are we able to make any plans for updating the web site?
-** What else is needed in order to make a release of 0.6?
+ * Help patchers for the minimal Max distro
+ * Are we able to make any plans for updating the web site?
+ * What else is needed in order to make a release of 0.6?
 
 Other topics : 
 
