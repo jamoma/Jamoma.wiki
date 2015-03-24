@@ -25,9 +25,13 @@ The main objective of the 3 days is to make a draft for a C++ Jamoma API :
 ## Wednesday
 * it could be nice to make a Jamoma Release to announce the new Score module and j.score external. Make a windows release seems also possible (and some people from Bilbao could test it)
 
-* **Saturday** : a broad meeting with Mathieu, Pascal, Julien, Trond and Théo to discuss about help panthers and what needs to be done to have a release.
+## Saturday
+* a BOD meeting with Mathieu, Pascal, Julien, Trond and Théo to discuss:
+** Help patchers for the minimal Max distro
+** Are we able to make any plans for updating the web site?
+** What else is needed in order to make a release of 0.6?
 
-other topics : 
+Other topics : 
 
-* integration test
-* prepare Thursday presentation
+* Integration test
+* Prepare Thursday presentation
