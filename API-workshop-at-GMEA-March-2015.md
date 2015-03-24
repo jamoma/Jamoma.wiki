@@ -8,7 +8,7 @@ The main objective of the 3 days is to make a draft for a C++ Jamoma API :
 * What is Jamoma made for ?
 * What services Jamoma provides ?
 * How to ease the use of Jamoma in a C++ code (without learning the Jamoma language) ?
-* Regarding this last point, I'd like to suggest "Effective Modern C++" by Scott Meyers as mandatory reading.  The video @ http://channel9.msdn.com/Events/GoingNative/2013/Opening-Keynote-Bjarne-Stroustrup is also good, particularly thinking about RAII. It will be difficult to have a conversation without some common basis on which to base any discussions. [tap]
+* Regarding this last point, I'd like to suggest ["Effective Modern C++" by Scott Meyers](http://shop.oreilly.com/product/0636920033707.do) as mandatory reading.  The video @ http://channel9.msdn.com/Events/GoingNative/2013/Opening-Keynote-Bjarne-Stroustrup is also good, particularly thinking about RAII. It will be difficult to have a conversation without some common basis on which to base any discussions. [tap]
 
 # Topics
 
