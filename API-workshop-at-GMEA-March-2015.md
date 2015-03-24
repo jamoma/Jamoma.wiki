@@ -15,12 +15,12 @@ The main objective of the 3 days is to make a draft for a C++ Jamoma API :
 ## Monday
 * **Done:** Step thru the debugger for j.parameter to understand the wrapper mechanism
 * **Done:** Look at the type method for TTData
-* **Done:** j.parameter dataspace and ramp lib: Now works for integer and decimal types, recent changes to dev branch on Core have been merged into this branch.
-* Quick overview of the last development made in OSSIA to get Trond in touch (i-score 0.3, j.score, i-score_player, API Editor and Network).
+* **Done:** j.parameter dataspace and ramp lib: Now works for integer and decimal types, and recent changes to dev branch on Core have been merged into this branch.
+* Quick overview of the last development made in OSSIA to get Trond up to speed (i-score 0.3, j.score, i-score_player, API Editor and Network).
 * About Network API : discussing attributes, all the discussion about the API is reported [here](https://docs.google.com/document/d/18RpFVmEjF2-qnCHSAMxnx8ihPr619hBvbC9Cz2ZuAyQ/edit)
 
 ## Tuesday
-* not sure… it certainly depends of the conclusion of monday discussion.
+* j.parameter dataspace and ramp lib: Make it work with type array as well.
 
 ## Wednesday
 * it could be nice to make a Jamoma Release to announce the new Score module and j.score external. Make a windows release seems also possible (and some people from Bilbao could test it)
