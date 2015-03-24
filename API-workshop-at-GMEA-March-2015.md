@@ -13,7 +13,7 @@ The main objective of the 3 days is to make a draft for a C++ Jamoma API :
 # Topics
 
 ## Monday
-* Step thru the debugger for j.parameter to understand the wrapper mechanism : done.
+* Step thru the debugger for j.parameter to understand the wrapper mechanism : - *Done*
 * Look at the type method for TTData : done.
 * Quick overview of the last development made in OSSIA to get Trond in touch (i-score 0.3, j.score, i-score_player, API Editor and Network).
 * About Network API : discussing attributes, all the discussion about the API is reported [here](https://docs.google.com/document/d/18RpFVmEjF2-qnCHSAMxnx8ihPr619hBvbC9Cz2ZuAyQ/edit)
