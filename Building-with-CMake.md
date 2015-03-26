@@ -20,7 +20,7 @@ Release build on OS X with full package :
 
 Release build on Windows with full package : 
 
-   cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_JAMOMAMAX:Bool=True -G "Visual Studio 12 2013" ../Jamoma
+    cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_JAMOMAMAX:Bool=True -G "Visual Studio 12 2013" ../Jamoma
     msbuild PACKAGE.vcxproj  /p:Configuration=Release /m
 
 ### Build tree
