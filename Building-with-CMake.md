@@ -6,14 +6,22 @@ The minimal CMake version required is 3.0.
 ## CMake basics
 ### Reference
 
-Release build on OS X with full package :  
+Setup : 
 
     git clone https://github.com/Jamoma/Jamoma
     # ...[clone Core & Implementations/Max, switch everything to dev]...
     mkdir build
     cd build
+
+Release build on OS X with full package :  
+
     cmake -DCMAKE_BUILD_TYPE=Release "-DCMAKE_OSX_ARCHITECTURES=x86_64;i386" -DBUILD_JAMOMAMAX:Bool=True ../Jamoma 
     make package -j4
+
+Release build on Windows with full package : 
+
+   cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_JAMOMAMAX:Bool=True -G "Visual Studio 12 2013" ../Jamoma
+    msbuild PACKAGE.vcxproj  /p:Configuration=Release /m
 
 ### Build tree
 CMake is not a build system per se, but more a meta-build system, in the sense that CMake's work is to generate platform-specific build scripts, in the format chosen by the user.
