@@ -182,6 +182,7 @@ This is in two steps because, basically, when building an app that involves both
 - Check that the iOS build works correctly.
 - Document the CMake code, and do a full check-up.
 - Windows x64 build.
+- Windows : copy MSVC100D.dll, PortAudio.dll, libsndfile.dll on the package.
 - Use the FOLDER command to make nice folders in IDEs.
 - Optimize the way things are linked together (for now some extensions may link with unneeded libraries, especially in JamomaMax world).
 - Document the extensions that don't build on some platforms because of missing libraries (e.g. no portaudio at all on Android).
