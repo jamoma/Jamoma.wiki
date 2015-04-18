@@ -4,14 +4,20 @@ July 19 - 26 at [Stetson University](http://www.stetson.edu/home/)
 
 Flight arrangements can be made to the following airports: [MCO](http://www.orlandoairports.net/), [SFB](http://www.orlandosanfordairport.com/), [DAB](http://www.flydaytonafirst.com/)
 
-## Who?
+## Who? (w flight info)
 
 * [Nathan Wolek](http://www.nathanwolek.com/) - host
-* [Timothy Place](https://74objects.wordpress.com/) - USA
+* [Timothy Place](https://74objects.wordpress.com/) - Kansas City USA
+ * arrive: 
+ * depart: 
 * [Trond Lossius](http://www.trondlossius.no/) - Norway
+ * arrive: 
+ * depart: 
 * [Jan Schacher](http://www.jasch.ch/) - Switzerland
+ * arrive: 
+ * depart: 
 
-## Main Topics
+## What? (main topics)
 
 * AudioGraph
 * DSP
