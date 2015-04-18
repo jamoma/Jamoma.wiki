@@ -23,6 +23,10 @@ Flight arrangements can be made to the following airports: [MCO](http://www.orla
 * DSP
 * SpatDIF
 
+## How?
+
+Support for this workshop has been provided through the Stetson's [Professional Development Committee](http://www.stetson.edu/other/brown-center/media/2015-summer-grant-awards.pdf) and [Office of the Provost](http://www.stetson.edu/administration/provost/index.php).
+
 ## Rough Schedule
 
 * Sun July 19 - travel day
