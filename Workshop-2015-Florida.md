@@ -1,13 +1,38 @@
 ## When and Where?
 
-@nwolek is willing to host at [Stetson](http://www.stetson.edu/home/). If we do this, we need to avoid the crazy months (March and April). During classes would enable me to request small stipends for speaking in classes and I will be teaching Computer Music 2 in that term. But not during classes means I will have more time to focus on the work.
+July 19 - 26 at [Stetson University](http://www.stetson.edu/home/)
 
-Some dates to be aware of on our [academic calendar](http://www.stetson.edu/administration/academic-affairs/media/academic-calendar-2014-2015.pdf):
-* before Spring term starts (January 12)
-* during Spring Break (March 2-6)
-* after graduation (May 9)
+Flight arrangements can be made to the following airports: [MCO](http://www.orlandoairports.net/), [SFB](http://www.orlandosanfordairport.com/), [DAB](http://www.flydaytonafirst.com/)
 
-## Jamoma DSP EffectLib extension
+## Who?
+
+* [Nathan Wolek](http://www.nathanwolek.com/) - host
+* [Timothy Place](https://74objects.wordpress.com/) - USA
+* [Trond Lossius](http://www.trondlossius.no/) - Norway
+* [Jan Schacher](http://www.jasch.ch/) - Switzerland
+
+## Main Topics
+
+* AudioGraph
+* DSP
+* SpatDIF
+
+## Rough Schedule
+
+* Sun July 19 - travel day
+* Mon July 20 - work
+* Tues July 21 - work
+* Wed July 22 - work
+* Thurs July 23 - work
+* Fri July 24 - morning - work / afternoon - sight seeing
+* Sat July 25 - travel day
+* Sun July 26 - travel day
+
+## Topic Notes
+
+Please use the following sections to begin gathering details about specific issues to be addressed during the workshop.
+
+### Jamoma DSP EffectLib extension
 
 * Trond believes that TTBalance should be refactored. This is an effect that depends on a side chain signal. Currently this is implemented in an adhoc manner on a single unit base, with the result that we are unable to use the standard wrappers for j.balance~ and j.balance= in Max. As side chains are quite common in various effects, we should rather extend EffectsLib to provide a standard implementation for effects requiring sidechains.
 * Trond believes that TTPanorama should be refactored. This is a stereo-out-only effect, but it is implemented on an adhoc basis, and consequently we are not able to use the standard wrappers for j.panorama~ and j.panorama= in Max. There might be other effects that only work with stereo inpput or output signals (such as stereo => mid-side and mid-side => stereo converters). We should rather provide a unified, standard implementation for this, so that the standard wrappers can be used.
