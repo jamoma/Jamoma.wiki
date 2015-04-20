@@ -19,7 +19,7 @@ Flight arrangements can be made to the following airports: [MCO](http://www.orla
 
 ## What? (main topics)
 
-* [AudioGraph](https://github.com/jamoma/JamomaCore/tree/master/AudioGraph)
+* [AudioGraph](https://github.com/jamoma/JamomaCore/tree/master/AudioGraph) & [Graph](https://github.com/jamoma/JamomaCore/tree/master/Graph)
 * [DSP](https://github.com/jamoma/JamomaCore/tree/master/DSP)
 * SpatDIF
 
