@@ -9,14 +9,19 @@ The minimal CMake version required is 3.0.
 Setup : 
 
     git clone https://github.com/Jamoma/Jamoma
-    # ...[clone Core & Implementations/Max, switch everything to dev]...
+    # ...[clone Core, Implementations/Max & Implementations/PureData, switch everything to dev]...
     mkdir build
     cd build
 
 Release build on OS X with full package :  
 
-    cmake -DCMAKE_BUILD_TYPE=Release "-DCMAKE_OSX_ARCHITECTURES=x86_64;i386" -DBUILD_JAMOMAMAX:Bool=True ../Jamoma 
-    make package -j4
+    cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_JAMOMAMAX:Bool=True -DBUILD_JAMOMAPD:Bool=True ../Jamoma 
+    make package -j16
+
+Release build on Linux :
+
+    cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_JAMOMAPD:Bool=True ../Jamoma 
+    make package -j16
 
 Release build on Windows with full package : 
 
@@ -36,14 +41,20 @@ The basic syntax is :
     cmake [options] ..path to a folder containing a CMakeLists.txt.. 
 
 For Jamoma, there is a `CMakeLists.txt` in the umbrella repository, and another in JamomaCore.
-When built from umbrella, both JamomaCore and JamomaMax will be built, with the goal to extend to other implementations of Jamoma.
+When built from umbrella, only JamomaCore will be built by default. You can enable other implentation build with [switches](#common-switches).
 
 CMake will then generate a build tree in the folder it is called from. It is good practice to make an out-of-source build (and for Jamoma it is critical since the Max package and some test files will be copied from the source folder to the build tree).
 
 For instance : 
 
     git clone https://github.com/Jamoma/Jamoma
-    ... setup the branches, etc ...
+    pushd Jamoma
+    git submodule update --init
+    git submodule foreach git checkout dev
+    git submodule foreach git pull
+    cd  Implementations/PureData
+    git submodule update --init
+    popd
     mkdir build
     cd build
     cmake ../Jamoma
@@ -81,8 +92,12 @@ For instance :
 
     cmake -DBUILD_JAMOMAMAX:Bool=True [...]
 
+### JamomaPd
+
+    cmake -DBUILD_JAMOMAPD:Bool=True [...]
+
 ### Code coverage 
-This requires gcov, lcov, and a Debug build.
+This requires gcovr, lcov, and a Debug build.
 
     cmake -DCMAKE_BUILD_TYPE=Debug -DCODE_COVERAGE=True [...]
 
@@ -109,9 +124,11 @@ To generate XCode projects targeted for iOS : (still experimental, I only quickl
     # Simulator
     cmake -G "Xcode" -DIOS_PLATFORM=SIMULATOR -DCMAKE_TOOLCHAIN_FILE=../Jamoma/Core/Shared/CMake/toolchains/iOS.cmake ../Jamoma/Core 
 
-To generate universal binaries (by default CMake only generates x64) : 
+To generate fat binaries (by default CMake only generates x64) : 
 
     cmake "-DCMAKE_OSX_ARCHITECTURES=x86_64;i386" ../Jamoma
+
+This switch is automatically enabled when building JamomaMax.
 
 To build tests statically linked : (this has to be reviewed, I haven't checked it since about two months)
 
