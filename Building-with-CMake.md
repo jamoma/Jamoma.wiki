@@ -23,9 +23,14 @@ Release build on Linux :
     cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_JAMOMAPD:Bool=True ../Jamoma 
     make package -j16
 
-Release build on Windows with full package : 
+Release build on Win32 with full package : 
 
     cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_JAMOMAMAX:Bool=True -G "Visual Studio 12 2013" ../Jamoma
+    msbuild PACKAGE.vcxproj  /p:Configuration=Release /m
+
+Release build on Win64 with full package : 
+
+    cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_JAMOMAMAX:Bool=True -G "Visual Studio 12 2013" -A x64 ../Jamoma
     msbuild PACKAGE.vcxproj  /p:Configuration=Release /m
 
 ### Build tree
