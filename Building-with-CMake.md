@@ -144,17 +144,17 @@ By default, CMake will look for an installed version of Visual Studio and genera
 To specify a version : 
 
     cmake -DCMAKE_BUILD_TYPE=[Debug or Release] -G "Visual Studio 12 2013" ../Jamoma/
-    cmake -DCMAKE_BUILD_TYPE=[Debug or Release] -G "Visual Studio 12 2013 (x64)" ../Jamoma/ # DOES NOT WORK YET
+    cmake -DCMAKE_BUILD_TYPE=[Debug or Release] -G "Visual Studio 12 2013" -A x64 ../Jamoma/ # In progress
 
 Jamoma has been tested with VS2013 but *might* work with VS2012.
 
 This will generate a `Jamoma.sln` in the current folder.
 
-To build :
+To build, either :
+ * Open the created VS solution and build from the IDE.
+ * `msbuild [ALL_BUILD/PACKAGE/...].vcxproj /p:Configuration=[Debug or Release, according to the configuration that was used for CMake] /m`
 
-    msbuild [ALL_BUILD/PACKAGE/...].vcxproj /p:Configuration=[Debug or Release, according to the configuration that was used for CMake] /m
 
-Or open the created VS solution.
 
 ### Linux
 
