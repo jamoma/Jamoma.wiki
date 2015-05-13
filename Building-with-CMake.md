@@ -95,11 +95,31 @@ For instance :
 
 ### JamomaMax
 
-    cmake -DBUILD_JAMOMAMAX:Bool=True [...]
+    cmake -DBUILD_JAMOMAMAX=ON [...]
 
 ### JamomaPd
 
-    cmake -DBUILD_JAMOMAPD:Bool=True [...]
+    cmake -DBUILD_JAMOMAPD=ON [...]
+
+### Local deployment
+
+When developping for Max or Puredata it is often useful to keep the Max/Pd package the application uses up-to-date after each build.
+You can use `make package` then open the archive and manually copy the file to `~/Documents/Max*/Package`.
+But this could be boring if you are building Jamoma several times a day.
+Instead you can set the installation folder with `-DJAMOMAPD_INSTALL_FOLDER=/absolute/path/to/Where/you/want`.
+And then run `cmake` on `cmake_install.cmake`with the requiered component.
+
+For instance, to install JamomaPd in the default user's package folder on OS X :
+    
+    cmake -DBUILD_JAMOMAPD=ON -DJAMOMAPD_INSTALL_FOLDER=$HOME/Library/Pd ../Jamoma-CMake
+    make
+    cmake -DCMAKE_INSTALL_COMPONENT=JamomaPd -P cmake_install.cmake
+
+And to install Max package to the default user's package folder on OS X :
+
+    cmake -DBUILD_JAMOMAMAX=ON -DJAMOMAMAX_INSTALL_FOLDER=$HOME/Documents/Max/Package ../Jamoma-CMake
+    make
+    cmake -DCMAKE_INSTALL_COMPONENT=JamomaMax -P cmake_install.cmake
 
 ### Code coverage 
 This requires gcovr, lcov, and a Debug build.
