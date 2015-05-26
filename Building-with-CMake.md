@@ -115,6 +115,8 @@ For instance, to install JamomaPd in the default user's package folder on OS X :
     make
     cmake -DCMAKE_INSTALL_COMPONENT=JamomaPd -P cmake_install.cmake
 
+Then to load Jamoma into PureData, add "Jamoma" to the library to load at startup. You can do that by launching Pd with `pd -lib Jamoma` or by adding it in the Preferences->Startup panel or even by putting a `[Jamoma]` object somewhere in your patch.
+
 And to install Max package to the default user's package folder on OS X :
 
     cmake -DBUILD_JAMOMAMAX=ON -DJAMOMAMAX_INSTALL_FOLDER=$HOME/Documents/Max/Package ../Jamoma-CMake
