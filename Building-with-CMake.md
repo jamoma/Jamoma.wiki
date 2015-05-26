@@ -123,6 +123,8 @@ And to install Max package to the default user's package folder on OS X :
     make
     cmake -DCMAKE_INSTALL_COMPONENT=JamomaMax -P cmake_install.cmake
 
+Thanks to the Max's extension mechanism, Jamoma will be automatically loaded at startup.
+
 ### Code coverage 
 This requires gcovr, lcov, and a Debug build.
 
