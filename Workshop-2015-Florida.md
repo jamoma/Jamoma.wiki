@@ -16,6 +16,9 @@ Flight arrangements can be made to the following airports: [MCO](http://www.orla
 * [Jan Schacher](http://www.jasch.ch/) - Switzerland
  * arrive: 
  * depart: 
+* Max Mustermann - USA
+ * arrive: Jul 18, 3:30 PM
+ * depart:
 
 ## What? (main topics)
 
