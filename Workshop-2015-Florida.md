@@ -18,7 +18,7 @@ Flight arrangements can be made to the following airports: [MCO](http://www.orla
  * depart: 
 * Max Mustermann - USA
  * arrive: MCO, Jul 18, 3:30 PM via Southwest
- * depart:
+ * depart: MCO, Jul 27, 9:9:05 AM via United
 
 ## What? (main topics)
 
