@@ -1,3 +1,30 @@
+Table of Contents
+=================
+
+  * [Motivation](#motivation)
+    * [CMake basics](#cmake-basics)
+      * [Reference](#reference)
+      * [Build tree](#build-tree)
+      * [Targets](#targets)
+  * [Build operations and variables](#build-operations-and-variables)
+    * [Common switches](#common-switches)
+      * [Debug / Release](#debug--release)
+      * [JamomaMax](#jamomamax)
+      * [JamomaPd](#jamomapd)
+      * [Local deployment](#local-deployment)
+      * [Code coverage](#code-coverage)
+    * [Generators and platform-specific variables](#generators-and-platform-specific-variables)
+      * [OS X](#os-x)
+      * [Windows](#windows)
+      * [Linux](#linux)
+      * [Android](#android)
+  * [Writing CMakeLists.txt for Jamoma subprojects](#writing-cmakeliststxt-for-jamoma-subprojects)
+    * [Cross Compilation](#cross-compilation)
+      * [Target : Rapsberry Pi](#target--rapsberry-pi)
+  * [Using Jamoma from external projects using CMake.](#using-jamoma-from-external-projects-using-cmake)
+  * [Known problems &amp; TODO](#known-problems--todo)
+
+
 # Motivation
 
 Make a reliable cross-platform build-system for Jamoma.
