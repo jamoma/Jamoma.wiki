@@ -189,6 +189,25 @@ To build, either :
 This requires the (heavy) Android SDK / NDK, and the Android toolchain file : 
 https://github.com/taka-no-me/android-cmake/tree/experimental. But after that it's as straightforward as it is for Linux.
 
+### Rapsberry Pi (Cross Compilation)
+
+The easiest way to build Jamoma for Raspberry Pi from Ubuntu 64bit is to checkout the toolchain here : https://github.com/avilleret/tools/tree/Jamoma with :
+
+    git clone -b Jamoma https://github.com/avilleret/tools.git
+
+It is based on the official Rapsberry Pi toolchain to which I added Jamoma dependencies.
+
+Then configure the build with the following : 
+
+    mkdir build 
+    cd build
+    mkdir RPi-bin
+    cmake -DCMAKE_TOOLCHAIN_FILE=../Shared/CMake/toolchains/arm-linux-gnueabihf.cmake -DJAMOMAPD_INSTALL_FOLDER=${PWD}/RPi-bin -DCROSS_COMPILER_PATH=${PWD}/../tools/arm-bcm2708/gcc-linaro-arm-linux-gnueabihf-raspbian-x64/ .. 
+    make
+    make install
+
+This will produce a Jamoma package in the `build/RPi-bin` folder that you can copy to your Raspberry Pi's `~/pd-externals` folder.
+
 # Writing CMakeLists.txt for Jamoma subprojects
 
 -> For a library (a simple one): 
@@ -199,7 +218,6 @@ https://github.com/jamoma/JamomaCore/blob/dev/DSP/extensions/AudioEngine/CMakeLi
 
 -> For a Max external : 
 https://github.com/jamoma/JamomaMax/blob/dev/source/j.cue/CMakeLists.txt
-
 
 # Using Jamoma from external projects using CMake.
 A CMake configuration file for the Jamoma project is generated.
