@@ -8,11 +8,11 @@ Flight arrangements can be made to the following airports: [MCO](http://www.orla
 
 * [Nathan Wolek](http://www.nathanwolek.com/) - host
 * [Timothy Place](https://74objects.wordpress.com/) - Kansas City USA
- * arrive: Jul 19, 6:12 AM via JetBlue 802
- * depart: Jul 24, 6:37 PM via JetBlue 801
+ * arrive: MCO, Jul 19, 6:12 AM via JetBlue 802
+ * depart: MCO, Jul 24, 6:37 PM via JetBlue 801
 * [Trond Lossius](http://www.trondlossius.no/) - Norway
- * arrive: 
- * depart: 
+ * arrive: MCO, Jul 18, 7:50 PM via Norwegian 7057
+ * depart: MCO, Jul 27, 11:00 PM via Norwegian 7056
 * [Jan Schacher](http://www.jasch.ch/) - Switzerland
  * arrive: MCO, Jul 19, 7:40 PM via Delta 1110
  * depart: MCO, Jul 27, 10:30 AM via Delta 2331
