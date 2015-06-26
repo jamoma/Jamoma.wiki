@@ -37,8 +37,8 @@ Support for this workshop has been provided through the Stetson's [Professional 
 * Tues July 21 - work
 * Wed July 22 - work
 * Thurs July 23 - work
-* Fri July 24 - morning - work / afternoon - sight seeing
-* Sat July 25 - travel day
+* Fri July 24 - work 
+* Sat July 25 - sight seeing
 * Sun July 26 - travel day
 
 ## Topic Notes
