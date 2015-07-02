@@ -1,6 +1,7 @@
 Table of Contents
 =================
 
+  * [Table of Contents](#table-of-contents)
   * [Motivation](#motivation)
     * [CMake basics](#cmake-basics)
       * [Reference](#reference)
@@ -18,11 +19,12 @@ Table of Contents
       * [Windows](#windows)
       * [Linux](#linux)
       * [Android](#android)
+      * [Rapsberry Pi (Cross Compilation)](#rapsberry-pi-cross-compilation)
+      * [Mingw-w64 (crosscompilation for Windows 32bit from Linux)](#mingw-w64-crosscompilation-for-windows-32bit-from-linux)
   * [Writing CMakeLists.txt for Jamoma subprojects](#writing-cmakeliststxt-for-jamoma-subprojects)
-    * [Cross Compilation](#cross-compilation)
-      * [Target : Rapsberry Pi](#target--rapsberry-pi)
   * [Using Jamoma from external projects using CMake.](#using-jamoma-from-external-projects-using-cmake)
   * [Known problems &amp; TODO](#known-problems--todo)
+
 
 
 # Motivation
