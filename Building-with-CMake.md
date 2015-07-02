@@ -235,6 +235,18 @@ Then configure the build with the following :
 
 This will produce a Jamoma package in the `build/RPi-bin` folder that you can copy to your Raspberry Pi's `~/pd-externals` folder.
 
+### Mingw-w64 (crosscompilation for Windows 32bit from Linux)
+
+You need a cutting edge version of the toolchain, at least the 4.0.2-4.
+Look at [mingw-w64.org](http://mingw-w64.org/doku.php/download) to find one for your OS.
+
+Then configure your project with something like (for JamomaPuredata) :
+
+    cmake -DBUILD_JAMOMAPD=ON -DBUILD_JAMOMAMAX=OFF -DCMAKE_TOOLCHAIN_FILE=../PureData/Shared/CMake/toolchains/mingw-64.cmake -DJAMOMA_CORE_SRC_PATH=`realpath ${PWD}/../PureData/JamomaCore` -DPD_MAIN_PATH="$PWD/pd" -DCMAKE_INSTALL_PREFIX="$PWD/JamomaInstall"  ../PureData/
+
+Note that for building JamomaPuredata, you need Pd source and pass the path to the source with `-DPD_MAIN_PATH="$PWD/pd"` option.
+Of course you need to adjust all the paths to yours.
+
 # Writing CMakeLists.txt for Jamoma subprojects
 
 -> For a library (a simple one): 
