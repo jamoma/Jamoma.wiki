@@ -46,6 +46,10 @@ Support for this workshop has been provided through the Stetson's [Professional 
 
 Please use the following sections to begin gathering details about specific issues to be addressed during the workshop.
 
+### Testing
+
+* Confirm that units tests are running in new CMake build configuration. If not, how can we ensure that this is still part of our regular release process?
+
 ### Jamoma DSP EffectLib extension
 
 * Trond believes that TTBalance should be refactored. This is an effect that depends on a side chain signal. Currently this is implemented in an adhoc manner on a single unit base, with the result that we are unable to use the standard wrappers for j.balance~ and j.balance= in Max. As side chains are quite common in various effects, we should rather extend EffectsLib to provide a standard implementation for effects requiring sidechains.
@@ -55,3 +59,7 @@ Please use the following sections to begin gathering details about specific issu
 ### Using Jamoma Core for DAW plug-in development
 
 * Trond and Nathan have an interest in using the Core apart in an IDE like Xcode to develop plug ins. This could be done using a [framework like wdl-ol](https://github.com/olilarkin/wdl-ol) as a starting point with Jamoma Core objects doing the actual processing of samples. Wondering if Tim might be able to sit down and walk us through this process. If we get it working, we should develop tutorial for others to follow.
+
+### Path forward for granular effects
+
+* [LowkeyNW package](https://github.com/nwolek/LowkeyNW) is now working with Max 7 and includes basic externals to build more complex granular effects. Should these be built in LowkeyNW package so that it becomes Jamoma user library OR should they be part of Jamoma Max implementation so that it becomes Max dependency?
