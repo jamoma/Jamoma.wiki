@@ -37,6 +37,7 @@ Support for this workshop has been provided through the Stetson's [Professional 
 * Mon July 20 - work
 * Tues July 21 - work
 * Wed July 22 - work
+** 20:00: SpatDIF Skype with Chikashi
 * Thurs July 23 - work
 * Fri July 24 - work 
 * Sat July 25 - sight seeing
