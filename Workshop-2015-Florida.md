@@ -64,6 +64,7 @@ Please use the following sections to begin gathering details about specific issu
 ### Path forward for granular effects
 
 * [LowkeyNW package](https://github.com/nwolek/LowkeyNW) is now working with Max 7 and includes basic externals to build more complex granular effects. Should these be built in LowkeyNW package so that it becomes Jamoma user library OR should they be part of Jamoma Max implementation so that it becomes Max dependency?
+* [Core Issue #296](https://github.com/jamoma/JamomaCore/issues/296) needs some discussion in order to restart work on fixing it and related issues.
 
 ### Path forward for SpatDIF and spatialization
 
