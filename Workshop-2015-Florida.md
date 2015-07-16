@@ -50,7 +50,7 @@ Please use the following sections to begin gathering details about specific issu
 
 ### Workflow & Testing
 
-* Can we finally migrate all projects to branching strategy agreed to at [04-20 BOD meeting](https://docs.google.com/document/d/1EuCpPJ3L8IdF4mh09JXo2tslNLav3Rt7wplS1Kd9P8w/edit)?
+* Can we finally migrate all projects to branching strategy agreed to at [04-20 BOD meeting](https://docs.google.com/document/d/1EuCpPJ3L8IdF4mh09JXo2tslNLav3Rt7wplS1Kd9P8w/edit) (master instead of dev)?
 * Confirm that units tests are running in new CMake build configuration. If not, how can we ensure that this is still part of our regular release process?
 
 ### Using Jamoma Core for DAW plug-in development
